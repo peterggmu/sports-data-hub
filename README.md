@@ -1,12 +1,12 @@
 <div align="center">
 
-<sub>OPEN REFERENCE ARCHIVE &nbsp;·&nbsp; 开放参考数据档案</sub>
+<sub>OPEN REFERENCE DATA &nbsp;·&nbsp; 开放参考数据</sub>
 
 <br>
 
-# 📐 事实的秩序
+# 🗄️ 数据仓库
 
-<sub>O R D E R &nbsp; O F &nbsp; F A C T S</sub>
+<sub>D A T A &nbsp; W A R E H O U S E</sub>
 
 <br>
 
@@ -158,4 +158,4 @@
 
 ---
 
-<div align="center"><sub>peterggmu &nbsp;·&nbsp; 📐 事实的秩序 / Order of Facts &nbsp;·&nbsp; CC BY 4.0 &nbsp;·&nbsp; Set in plain Markdown, no external assets.</sub></div>
+<div align="center"><sub>peterggmu &nbsp;·&nbsp; 🗄️ 数据仓库 / Data Warehouse &nbsp;·&nbsp; CC BY 4.0 &nbsp;·&nbsp; Set in plain Markdown, no external assets.</sub></div>
