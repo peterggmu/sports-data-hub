@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/womens-world-cup-bid-venue.schema.json",
+  "title": "WomensWorldCupBidVenue",
+  "type": "object",
+  "required": [
+    "id",
+    "bid_year",
+    "host_zh",
+    "city_zh",
+    "venue_zh",
+    "venue_en",
+    "capacity",
+    "venue_rating",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(2031|2035)-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "bid_year": {
+      "type": "integer",
+      "enum": [
+        2031,
+        2035
+      ]
+    },
+    "host_zh": {
+      "type": "string",
+      "enum": [
+        "美国",
+        "墨西哥",
+        "哥斯达黎加",
+        "牙买加",
+        "英格兰",
+        "北爱尔兰",
+        "苏格兰",
+        "威尔士"
+      ]
+    },
+    "city_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "venue_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "venue_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capacity": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "venue_rating": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "notes_zh": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}
