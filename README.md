@@ -15,6 +15,7 @@
 | olympic-host-elections | 奥运会主办城市选举 | 体育 | 64 |
 | world-cup-bid-votes | 2026 年世界杯申办投票 | 体育 | 203 |
 | womens-world-cup-bid-votes | 2027 年女足世界杯申办投票 | 体育 | 207 |
+| womens-world-cup-bid-venues | 2031/2035 女足世界杯申办赛场 | 体育 | 39 |
 | unesco-creative-cities | 联合国教科文组织创意城市 | 文化 | 406 |
 | soviet-largest-cities | 苏联最大城市 | 社会 | 10 |
 
@@ -29,6 +30,7 @@ sports-data-hub/
 │   │   ├── olympic-host-elections/
 │   │   ├── world-cup-bid-votes/
 │   │   ├── womens-world-cup-bid-votes/
+│   │   ├── womens-world-cup-bid-venues/
 │   │   ├── unesco-creative-cities/
 │   │   └── soviet-largest-cities/
 │   └── schemas/          # JSON Schema 字段规范
@@ -56,6 +58,7 @@ sports-data-hub/
 - 奥运主办城市选举总表：[`data/normalized/olympic-host-elections/index.csv`](data/normalized/olympic-host-elections/index.csv)
 - 2026 世界杯申办投票明细：[`data/normalized/world-cup-bid-votes/index.csv`](data/normalized/world-cup-bid-votes/index.csv)
 - 2027 女足世界杯申办投票明细：[`data/normalized/womens-world-cup-bid-votes/index.csv`](data/normalized/womens-world-cup-bid-votes/index.csv)
+- 2031/2035 女足世界杯申办赛场总表：[`data/normalized/womens-world-cup-bid-venues/index.csv`](data/normalized/womens-world-cup-bid-venues/index.csv)
 - UNESCO 创意城市总表：[`data/normalized/unesco-creative-cities/index.csv`](data/normalized/unesco-creative-cities/index.csv)
 - 苏联十大城市总表：[`data/normalized/soviet-largest-cities/index.csv`](data/normalized/soviet-largest-cities/index.csv)
 - Schema 目录：[`data/schemas/`](data/schemas/)
