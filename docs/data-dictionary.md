@@ -22,6 +22,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - 世界杯申办投票文件 `id` 格式：`YYYY-world-cup-bid`。
 - 女足世界杯申办投票文件 `id` 格式：`YYYY-womens-world-cup-bid`。
 - 女足世界杯申办赛场 `id` 格式：`申办年份-场馆英文slug`，例如 `2031-mercedes-benz-stadium`、`2035-wembley-stadium`；slug 由场馆英文名转小写、非字母数字统一转连字符。
+- U17 世界杯球员 `id` 格式：`u17-年份-国家队代码-两位号码`，例如 `u17-2026-alg-01`；教练 `id` 格式：`u17-年份-国家队代码-coach`，例如 `u17-2026-alg-coach`。
 - UNESCO 创意城市 `id` 格式：`类别slug-城市英文slug`；城市 slug 去除重音符、非字母数字统一转连字符，例如 `literature-edinburgh`、`music-ghent`、`crafts-folk-art-santa-fe`。
 - 苏联最大城市 `id` 格式：`soviet-largest-cities-当时城市英文slug`，例如 `soviet-largest-cities-moscow`、`soviet-largest-cities-leningrad`。
 - 日期字段使用 `YYYY-MM-DD`；日期时间使用 ISO 8601 并带时区偏移，例如 `2026-11-25T19:30:00+08:00`。
@@ -251,3 +252,51 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - `bid_year` 由主办方推导：中北美及加勒比主办方归 2031，英国四地区归 2035；raw 层不添加该列，原样保留用户提供的六列。
 - 赛场评分按来源清单原样收录，当前未附评分口径或发布方；如后续取得来源，在 `notes_zh` 或本节补充说明。
 - 华盛顿 `New RFK Stadium` 原文标注「在建」，墨西哥城条目中文沿用「阿兹特克体育场」、英文为现用名 `Estadio Banorte`，均在 `notes_zh` 说明。
+
+## 九、u17-world-cup-2026-squad（2026 卡塔尔 U17 世界杯参赛名单）
+
+记录 FIFA U-17 World Cup Qatar 2026 的 48 支参赛队、1008 名球员与 48 名主教练，来自官方名单 PDF 版本 1（2026-11-30 16:58 UTC）。
+
+### player（球员）
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `u17-年份-国家队代码-两位号码`，全局唯一 |
+| tournament | string | 是 | 赛事全名 `FIFA U-17 World Cup Qatar 2026` |
+| country | string | 是 | 国家/地区名 |
+| code | string | 是 | 三字母国家队代码，如 `ALG` |
+| squad_number | integer | 是 | 球衣号码，1–21 |
+| position | string | 是 | 位置：`GK` / `DF` / `MF` / `FW` |
+| player_name | string | 是 | 名单原文姓名（姓氏大写在前） |
+| first_names | string | 是 | 名字 |
+| last_names | string | 是 | 姓氏 |
+| name_on_shirt | string | 是 | 球衣印名 |
+| dob | string | 是 | 出生日期，`YYYY-MM-DD`；由 raw 层 `DD/MM/YYYY` 转换 |
+| club | string | 是 | 俱乐部，含国家代码；自由球员为 `N/A (Free Agent)` |
+| height_cm | integer | 是 | 身高，单位：厘米 |
+| updated_at | string | 是 | 最后核对日期 |
+
+### coach（教练）
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `u17-年份-国家队代码-coach` |
+| tournament | string | 是 | 赛事全名 |
+| country | string | 是 | 执教国家/地区 |
+| code | string | 是 | 三字母国家队代码 |
+| coach_name | string | 是 | 名单原文姓名 |
+| first_names | string | 是 | 名字 |
+| last_names | string | 是 | 姓氏 |
+| nationality | string | 是 | 国籍，可与执教国家不同 |
+| updated_at | string | 是 | 最后核对日期 |
+
+### meta（元信息）
+
+`dataset`、`pdf_version`、`tournament_dates`、`teams_in_document`、`players_extracted`、`coaches_extracted`、`data_gap`、`updated_at`。赛事日期为 2026-11-19 至 2026-12-13；`data_gap` 原文说明：美国队被移除、多米尼加共和国名单已补入，无缺口。
+
+存储与口径约定：
+
+- `normalized/u17-world-cup-2026-squads/` 含 `players.json`（1008 条数组）、`coaches.json`（48 条数组）、`meta.json`（对象）及全量 `index.csv`（以球员为主表，1008 行）。
+- `data/schemas/` 下有三个对应 Schema：`u17-world-cup-2026-player.schema.json`、`u17-world-cup-2026-coach.schema.json`、`u17-world-cup-2026-meta.schema.json`；注册表 `schema_path` 指向球员 Schema。
+- `data/raw/self-collected/u17-world-cup-2026-squads/` 保存按工作表拆分的原始 TSV：`2026-12-03-players.tsv`、`2026-12-03-coaches.tsv`、`2026-12-03-meta.tsv`，字段与值均原样保留（含 `DD/MM/YYYY` 出生日期与带千分位写法的说明文本）。
+- 源工作簿 `FIFA U-17 World Cup Qatar 2026 Squad Data.xlsx` 含 Players / Coaches / Meta 三个工作表；48 队每队恰好 21 人，共 1008 人，数据与 Meta 计数一致。

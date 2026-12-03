@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/u17-world-cup-2026-coach.schema.json",
+  "title": "U17WorldCup2026Coach",
+  "type": "object",
+  "required": [
+    "id",
+    "tournament",
+    "country",
+    "code",
+    "coach_name",
+    "first_names",
+    "last_names",
+    "nationality",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^u17-2026-[a-z]{3}-coach$"
+    },
+    "tournament": {
+      "type": "string",
+      "const": "FIFA U-17 World Cup Qatar 2026"
+    },
+    "country": {
+      "type": "string",
+      "minLength": 1
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "coach_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "first_names": {
+      "type": "string",
+      "minLength": 1
+    },
+    "last_names": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nationality": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}
