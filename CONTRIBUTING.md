@@ -18,11 +18,11 @@
 
 | 方式 / Way | 入口 / Entry | 说明 / Notes |
 | --- | --- | --- |
-| 报告数据错误 / Report an error | [数据勘误表单](https://github.com/peterggmu/sports-data-hub/issues/new/choose) | 提供数据集 slug、记录 `id`、字段、当前值与可核对的来源出处 |
-| 建议新数据集 / Propose a dataset | [新数据集建议表单](https://github.com/peterggmu/sports-data-hub/issues/new/choose) | 说明领域、数据来源与收录价值 |
+| 报告数据错误 / Report an error | [开一个 Issue](https://github.com/peterggmu/sports-data-hub/issues/new) | 提供数据集 slug、记录 `id`、字段、当前值与可核对的来源出处 |
+| 建议新数据集 / Propose a dataset | [开一个 Issue](https://github.com/peterggmu/sports-data-hub/issues/new) | 说明领域、数据来源与收录价值 |
 | 提交数据更新 / Submit data | 直接发 Pull Request | 先读第 02、03 节与 [数据字典](docs/data-dictionary.md) |
 
-*For corrections or dataset proposals, open an issue using the templates. For data updates, send a PR after reading the rules below.*
+*For corrections and dataset proposals, open an issue. For data updates, send a PR after reading the rules below.*
 
 <br>
 
@@ -35,7 +35,7 @@
 3. **注册表必须同步**：`data/registry.json` 中登记 `domain`、`record_count`、`normalized_dir`、`index_path`、`schema_path`、`raw_dir`；`index.csv` 的数据行数必须与 `record_count` 完全一致。不允许出现未登记的 normalized 数据集目录。
 4. **ID 一经分配不可更改**：统一使用小写英文 slug，实体改名时只修改名称字段；各数据集的 ID 格式见数据字典「ID 规则」。
 5. **字段规范**：暂缺字段统一填 `null`，不留空字符串、不自行编造；日期用 `YYYY-MM-DD`，日期时间用带时区偏移的 ISO 8601。
-6. **提交信息写明数据范围与来源**（README 第 08 节要求）。
+6. **提交信息写明数据范围与来源**（README 第 06 节要求）。
 
 <br>
 
