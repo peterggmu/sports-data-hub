@@ -12,7 +12,7 @@
 
 **把散落的事实，整理成可复用的数据**
 
-<sub>Structured reference data on sport, culture &amp; society · CSV / JSON · CC BY 4.0</sub>
+<sub>Structured reference data on sport, culture &amp; society · CSV / JSON · CC BY 4.0 + CC0</sub>
 
 <br>
 
@@ -37,7 +37,7 @@
     <td><strong>07</strong><br><sub>数据集 / Datasets</sub></td>
     <td><strong>1,937</strong><br><sub>记录 / Records</sub></td>
     <td><strong>03</strong><br><sub>领域 / Domains</sub></td>
-    <td><strong>CC BY 4.0</strong><br><sub>许可 / License</sub></td>
+    <td><strong>CC BY 4.0</strong><br><sub>许可 · 1 项 CC0</sub></td>
   </tr>
 </table>
 
@@ -61,7 +61,7 @@
 | **唯一事实来源** / Single source of truth | 标准化记录存于 `data/normalized/`，按 `data/schemas/` 下的 Schema 校验；原始采集结果在 `data/raw/` 只追加、不覆盖 |
 | **中央注册表** / One registry | 领域、记录数与各类路径统一登记在 [`data/registry.json`](data/registry.json)；物理目录平铺，逻辑分类可查 |
 | **可追溯** / Traceable | 每个数据集具备 `index.csv` 总表、对应 Schema 与稳定 ID；字段与 ID 规则见[数据字典](docs/data-dictionary.md) |
-| **开箱可用** / Zero setup | 无需 API、无需账号，直接读文件；CC BY 4.0，署名即可使用 |
+| **开箱可用** / Zero setup | 无需 API、无需账号，直接读文件；默认 CC BY 4.0（署名即可使用），UNESCO 数据集为 CC0 |
 
 <br>
 
@@ -88,18 +88,18 @@
 
 ## 04 &nbsp; 📚 数据集清单 / Datasets
 
-| # | 目录 / Dataset | 中文名 / Name | 领域 / Domain | 记录数 / Records |
-| ---: | --- | --- | --- | ---: |
-| 01 | olympic-host-elections | 奥运会主办城市选举 | 🏅 体育 | 64 |
-| 02 | world-cup-bid-votes | 2026 年世界杯申办投票 | 🏅 体育 | 203 |
-| 03 | womens-world-cup-bid-votes | 2027 年女足世界杯申办投票 | 🏅 体育 | 207 |
-| 04 | womens-world-cup-bid-venues | 2031/2035 女足世界杯申办赛场 | 🏅 体育 | 39 |
-| 05 | u17-world-cup-2026-squads | 2026 卡塔尔 U17 世界杯参赛名单 | 🏅 体育 | 1008 |
-| 06 | unesco-creative-cities | 联合国教科文组织创意城市 | 🎭 文化 | 406 |
-| 07 | soviet-largest-cities | 苏联最大城市 | 👥 社会 | 10 |
-| | **合计 / Total** | **7 个数据集** | | **1,937** |
+| # | 目录 / Dataset | 中文名 / Name | 领域 / Domain | 记录 / Records | 许可 / License |
+| ---: | --- | --- | --- | ---: | --- |
+| 01 | olympic-host-elections | 奥运会主办城市选举 | 🏅 体育 | 64 | CC BY 4.0 |
+| 02 | world-cup-bid-votes | 2026 年世界杯申办投票 | 🏅 体育 | 203 | CC BY 4.0 |
+| 03 | womens-world-cup-bid-votes | 2027 年女足世界杯申办投票 | 🏅 体育 | 207 | CC BY 4.0 |
+| 04 | womens-world-cup-bid-venues | 2031/2035 女足世界杯申办赛场 | 🏅 体育 | 39 | CC BY 4.0 |
+| 05 | u17-world-cup-2026-squads | 2026 卡塔尔 U17 世界杯参赛名单 | 🏅 体育 | 1008 | CC BY 4.0 |
+| 06 | unesco-creative-cities | 联合国教科文组织创意城市 | 🎭 文化 | 406 | **CC0 1.0** |
+| 07 | soviet-largest-cities | 苏联最大城市 | 👥 社会 | 10 | CC BY 4.0 |
+| | **合计 / Total** | **7 个数据集** | | **1,937** | 6 × CC BY · 1 × CC0 |
 
-<sub>目录名即数据集 slug；字段名与 ID 规则见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。/ The directory name is the dataset slug.</sub>
+<sub>目录名即数据集 slug；字段名与 ID 规则见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。逐集许可同时写在 [`data/registry.json`](data/registry.json) 的 `license` 字段 / The directory name is the dataset slug; per-dataset license is also recorded in the registry.</sub>
 
 <br>
 
@@ -116,7 +116,7 @@
 1. 新数据先入 `data/raw/`；
 2. 按 `docs/data-dictionary.md` 清洗，并通过 `data/schemas/` 下对应 Schema 校验；
 3. 写入 `data/normalized/` 对应目录，同时更新该目录的 `index.csv`；
-4. 在 `data/registry.json` 同步登记或更新该数据集的领域、记录数、路径与更新日期；
+4. 在 `data/registry.json` 同步登记或更新该数据集的领域、记录数、路径、许可与更新日期；
 5. 提交信息写明数据范围与来源。
 
 <br>
@@ -146,16 +146,26 @@
 
 ## 08 &nbsp; ⚖️ 许可与引用 / License & Citation
 
-本仓库数据采用 [CC BY 4.0（署名 4.0 国际）](LICENSE) 许可。转载、改编或再发布时，请注明来源为 `peterggmu/sports-data-hub`、提供许可证链接，并说明是否作了修改。
+**按数据集分别授权。** 其余 6 个数据集默认 [CC BY 4.0（署名 4.0 国际）](LICENSE)；`unesco-creative-cities` 采用 [CC0 1.0（公共领域奉献）](https://creativecommons.org/publicdomain/zero/1.0/)。逐集许可见第 04 节清单，并与 [`data/registry.json`](data/registry.json) 的 `license` 字段一致。
 
-*Licensed under CC BY 4.0. Please credit `peterggmu/sports-data-hub`, link the license, and indicate whether changes were made.*
+| 范围 / Scope | 许可 / License | 复用要求 / Requirements |
+| --- | --- | --- |
+| 体育与社会主题 6 个数据集 | CC BY 4.0 | 注明来源 `peterggmu/sports-data-hub`、附许可证链接、说明是否修改 |
+| `unesco-creative-cities` | CC0 1.0 | 无需署名，可自由复制、改编、再发布，无需说明修改 |
 
-> **建议引用格式 / Suggested citation**
->
-> `peterggmu. sports-data-hub [DB/OL]. https://github.com/peterggmu/sports-data-hub, CC BY 4.0 (accessed YYYY-MM-DD).`
+**为什么 UNESCO 这份是 CC0？** 本表只收录城市、国家、命名年份与创意领域等**事实性信息**——事实本身通常不受著作权保护；中文译名、稳定 ID 与 Schema 是本仓库的整理成果。UNESCO 官方数据集采用 CC BY-SA 4.0，但本仓库未复制其描述性文字或图像，故可对整理后的成果作公共领域奉献。
+
+> [!IMPORTANT]
+> CC0 只覆盖本仓库整理后的成果，不代表 UNESCO 官方对其内容改用 CC0。如需引用 UNESCO 的描述性原文，请遵循其官方条款（CC BY-SA 4.0）。
+
+**建议引用格式 / Suggested citation**
+
+> `peterggmu. sports-data-hub [DB/OL]. https://github.com/peterggmu/sports-data-hub, license per dataset (accessed YYYY-MM-DD).`
+
+*Licensed per dataset: CC BY 4.0 by default, CC0 1.0 for `unesco-creative-cities`. Credit `peterggmu/sports-data-hub` where CC BY applies; check the registry for the per-dataset license.*
 
 <br>
 
 ---
 
-<div align="center"><sub>peterggmu &nbsp;·&nbsp; 🗄️ 数据仓库 / Data Warehouse &nbsp;·&nbsp; CC BY 4.0 &nbsp;·&nbsp; Set in plain Markdown, no external assets.</sub></div>
+<div align="center"><sub>peterggmu &nbsp;·&nbsp; 🗄️ 数据仓库 / Data Warehouse &nbsp;·&nbsp; CC BY 4.0 + CC0 &nbsp;·&nbsp; Set in plain Markdown, no external assets.</sub></div>

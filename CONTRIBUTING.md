@@ -32,7 +32,7 @@
 
 1. **raw 层只追加**：原始采集结果按 `data/raw/self-collected/<数据集 slug>/<日期>` 存放，永不覆盖，便于回溯重跑。
 2. **normalized 是唯一事实来源**：按 Schema 清洗后的记录才是正式数据；每个数据集目录必须满足「实体目录标准构成」——必备 `index.csv` 总表、一个或多个 JSON 数据文件，并在 `data/schemas/` 下有对应 Schema。
-3. **注册表必须同步**：`data/registry.json` 中登记 `domain`、`record_count`、`normalized_dir`、`index_path`、`schema_path`、`raw_dir`；`index.csv` 的数据行数必须与 `record_count` 完全一致。不允许出现未登记的 normalized 数据集目录。
+3. **注册表必须同步**：`data/registry.json` 中登记 `domain`、`record_count`、`normalized_dir`、`index_path`、`schema_path`、`raw_dir`、`license`；`index.csv` 的数据行数必须与 `record_count` 完全一致。不允许出现未登记的 normalized 数据集目录。
 4. **ID 一经分配不可更改**：统一使用小写英文 slug，实体改名时只修改名称字段；各数据集的 ID 格式见数据字典「ID 规则」。
 5. **字段规范**：暂缺字段统一填 `null`，不留空字符串、不自行编造；日期用 `YYYY-MM-DD`，日期时间用带时区偏移的 ISO 8601。
 6. **提交信息写明数据范围与来源**（README 第 06 节要求）。
@@ -44,16 +44,23 @@
 1. 新数据先入 `data/raw/`；
 2. 按 `docs/data-dictionary.md` 清洗，并通过 `data/schemas/` 下对应 Schema 校验；
 3. 写入 `data/normalized/` 对应目录，同时更新该目录的 `index.csv`；
-4. 在 `data/registry.json` 同步登记或更新该数据集的领域、记录数、路径与更新日期；
+4. 在 `data/registry.json` 同步登记或更新该数据集的领域、记录数、路径、许可与更新日期；
 5. 提交信息写明数据范围与来源。
 
 <br>
 
 ## 04 &nbsp; 许可 / License
 
-本仓库数据采用 [CC BY 4.0（署名 4.0 国际）](LICENSE) 许可。转载、改编或再发布时，请注明来源为 `peterggmu/sports-data-hub`、提供许可证链接，并说明是否作了修改。
+按数据集分别授权，逐集标注见 [`data/registry.json`](data/registry.json) 的 `license` 字段与 [README 第 04 节](README.md)：
 
-*Licensed under CC BY 4.0. Please credit `peterggmu/sports-data-hub`, link the license, and indicate whether changes were made.*
+| 范围 / Scope | 许可 / License | 复用要求 / Requirements |
+| --- | --- | --- |
+| 其余 6 个数据集 | CC BY 4.0 | 注明来源 `peterggmu/sports-data-hub`、附许可证链接、说明是否修改 |
+| `unesco-creative-cities` | CC0 1.0 | 无需署名，可自由复制、改编、再发布 |
+
+新增数据集默认 **CC BY 4.0**。仅在数据只含事实性信息、且未复制上游受版权保护的表述时，才可标 CC0；理由须写入 Issue 或 PR 说明，并同步 README 与注册表。
+
+*Licensed per dataset: CC BY 4.0 by default, CC0 1.0 for `unesco-creative-cities`. Add `license` to the registry when introducing a dataset.*
 
 <br>
 

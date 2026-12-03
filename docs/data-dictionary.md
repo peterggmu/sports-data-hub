@@ -9,7 +9,7 @@
    - 独立实体类：一条记录一个 JSON，文件名与记录 `id` 一致；
    - 事件 / 名册类（如投票、整批城市）：按事件或类别存为一个或多个 JSON 数组文件。
 3. **对应 JSON Schema（必备）**：在 `data/schemas/` 下有与该数据集对应的 `.schema.json`，所有 JSON 数据须通过其校验。
-4. **中央注册表登记（必备）**：该数据集的 `domain`、`record_count`、`normalized_dir`、`index_path`、`schema_path`、`raw_dir` 均在 `data/registry.json` 登记；不允许出现未登记的 normalized 数据集目录。
+4. **中央注册表登记（必备）**：该数据集的 `domain`、`record_count`、`normalized_dir`、`index_path`、`schema_path`、`raw_dir`、`license` 均在 `data/registry.json` 登记；不允许出现未登记的 normalized 数据集目录。`license` 默认 `CC-BY-4.0`；仅 `unesco-creative-cities` 为 `CC0-1.0`（事实性信息 + 本仓库自行整理，未复制上游受版权保护的表述）。
 5. **空目录占位**：尚未写入数据的预留目录，用一个空的 `.gitkeep` 文件占位以保留目录；正式入库后移除占位并补齐上述构成。当前 `normalized/` 下无空目录。
 
 raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slug>/` 下保存按日期命名的原始采集文件（如 `2026-11-25.tsv`），只追加、不覆盖，与 normalized 目录一一对应。

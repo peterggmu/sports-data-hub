@@ -24,7 +24,8 @@
       "schema_path": "data/schemas/olympic-host-election.schema.json",
       "raw_dir": "data/raw/self-collected/olympic-host-elections",
       "source_type": "self-collected",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-11-25",
+      "license": "CC-BY-4.0"
     },
     {
       "id": "world-cup-bid-votes",
@@ -38,7 +39,8 @@
       "schema_path": "data/schemas/world-cup-bid-vote.schema.json",
       "raw_dir": "data/raw/self-collected/world-cup-bid-votes",
       "source_type": "self-collected",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-11-25",
+      "license": "CC-BY-4.0"
     },
     {
       "id": "womens-world-cup-bid-votes",
@@ -52,7 +54,8 @@
       "schema_path": "data/schemas/womens-world-cup-bid-vote.schema.json",
       "raw_dir": "data/raw/self-collected/womens-world-cup-bid-votes",
       "source_type": "self-collected",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-11-25",
+      "license": "CC-BY-4.0"
     },
     {
       "id": "womens-world-cup-bid-venues",
@@ -66,7 +69,8 @@
       "schema_path": "data/schemas/womens-world-cup-bid-venue.schema.json",
       "raw_dir": "data/raw/self-collected/womens-world-cup-bid-venues",
       "source_type": "self-collected",
-      "updated_at": "2026-12-03"
+      "updated_at": "2026-12-03",
+      "license": "CC-BY-4.0"
     },
     {
       "id": "u17-world-cup-2026-squads",
@@ -80,7 +84,8 @@
       "schema_path": "data/schemas/u17-world-cup-2026-player.schema.json",
       "raw_dir": "data/raw/self-collected/u17-world-cup-2026-squads",
       "source_type": "self-collected",
-      "updated_at": "2026-12-03"
+      "updated_at": "2026-12-03",
+      "license": "CC-BY-4.0"
     },
     {
       "id": "unesco-creative-cities",
@@ -94,7 +99,8 @@
       "schema_path": "data/schemas/unesco-creative-city.schema.json",
       "raw_dir": "data/raw/self-collected/unesco-creative-cities",
       "source_type": "self-collected",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-11-25",
+      "license": "CC0-1.0"
     },
     {
       "id": "soviet-largest-cities",
@@ -108,7 +114,18 @@
       "schema_path": "data/schemas/soviet-largest-city.schema.json",
       "raw_dir": "data/raw/self-collected/soviet-largest-cities",
       "source_type": "self-collected",
-      "updated_at": "2026-11-26"
+      "updated_at": "2026-11-26",
+      "license": "CC-BY-4.0"
     }
-  ]
+  ],
+  "licenses": {
+    "default": "CC-BY-4.0",
+    "exceptions": [
+      {
+        "id": "unesco-creative-cities",
+        "license": "CC0-1.0",
+        "reason": "事实性信息 + 本仓库自行整理的中文译名与 Schema，未复制上游受版权保护的表述"
+      }
+    ]
+  }
 }
