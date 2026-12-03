@@ -32,9 +32,6 @@ sports-data-hub/
 │   │   ├── unesco-creative-cities/
 │   │   └── soviet-largest-cities/
 │   └── schemas/          # JSON Schema 字段规范
-├── assets/               # 队徽、球场照片等素材
-├── artifacts/            # PPT、海报、视频等产物的清单与外链
-├── scripts/              # 采集、清洗、校验、Notion 同步脚本
 └── docs/                 # 数据字典与规则说明
 ```
 
@@ -43,8 +40,6 @@ sports-data-hub/
 1. **raw**：原样保存采集结果，永不覆盖，便于回溯重跑。
 2. **normalized**：按 Schema 清洗后的记录，是唯一事实来源。每个数据集目录遵循统一的「实体目录标准构成」（必备 `index.csv` 总表、一个或多个 JSON 数据文件，并在 `data/schemas/` 有对应 Schema），详见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。
 3. **registry**：不存放数据本身，只登记数据集元信息与路径，是浏览和检索全库的入口。
-4. **assets**：图片素材直接入库；视频等大文件走 Git LFS 或外部存储，仓库内只存路径。
-5. **artifacts**：成品文件本身放 Release 或云盘，目录内只保留清单和链接。
 
 ## 数据更新流程
 
@@ -52,8 +47,7 @@ sports-data-hub/
 2. 按 `docs/data-dictionary.md` 清洗，并通过 `data/schemas/` 下对应 Schema 校验；
 3. 写入 `data/normalized/` 对应目录，同时更新该目录的 `index.csv`；
 4. 在 `data/registry.json` 同步登记或更新该数据集的领域、记录数、路径与更新日期；
-5. 提交信息写明数据范围与来源；
-6. 需要时再由脚本单向同步到 Notion。
+5. 提交信息写明数据范围与来源。
 
 ## 文档
 
@@ -65,3 +59,7 @@ sports-data-hub/
 - UNESCO 创意城市总表：[`data/normalized/unesco-creative-cities/index.csv`](data/normalized/unesco-creative-cities/index.csv)
 - 苏联十大城市总表：[`data/normalized/soviet-largest-cities/index.csv`](data/normalized/soviet-largest-cities/index.csv)
 - Schema 目录：[`data/schemas/`](data/schemas/)
+
+## 许可
+
+本仓库数据采用 [CC BY 4.0（署名 4.0 国际）](LICENSE) 许可。转载、改编或再发布时，请注明来源为 `peterggmu/sports-data-hub`、提供许可证链接，并说明是否作了修改。
