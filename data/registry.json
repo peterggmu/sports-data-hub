@@ -5,7 +5,7 @@
   "default_branch": "main",
   "source_type": "self-collected",
   "updated_at": "2026-12-03",
-  "dataset_count": 6,
+  "dataset_count": 7,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -65,6 +65,20 @@
       "index_path": "data/normalized/womens-world-cup-bid-venues/index.csv",
       "schema_path": "data/schemas/womens-world-cup-bid-venue.schema.json",
       "raw_dir": "data/raw/self-collected/womens-world-cup-bid-venues",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "u17-world-cup-2026-squads",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "2026 卡塔尔 U17 世界杯参赛名单",
+      "status": "active",
+      "record_count": 1008,
+      "normalized_dir": "data/normalized/u17-world-cup-2026-squads",
+      "index_path": "data/normalized/u17-world-cup-2026-squads/index.csv",
+      "schema_path": "data/schemas/u17-world-cup-2026-player.schema.json",
+      "raw_dir": "data/raw/self-collected/u17-world-cup-2026-squads",
       "source_type": "self-collected",
       "updated_at": "2026-12-03"
     },
