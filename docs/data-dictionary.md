@@ -21,6 +21,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - 奥运主办城市选举 `id` 格式：`届次年份-summer/winter`，例如 `1936-summer`、`2022-winter`。
 - 世界杯申办投票文件 `id` 格式：`YYYY-world-cup-bid`。
 - 女足世界杯申办投票文件 `id` 格式：`YYYY-womens-world-cup-bid`。
+- 女足世界杯申办赛场 `id` 格式：`申办年份-场馆英文slug`，例如 `2031-mercedes-benz-stadium`、`2035-wembley-stadium`；slug 由场馆英文名转小写、非字母数字统一转连字符。
 - UNESCO 创意城市 `id` 格式：`类别slug-城市英文slug`；城市 slug 去除重音符、非字母数字统一转连字符，例如 `literature-edinburgh`、`music-ghent`、`crafts-folk-art-santa-fe`。
 - 苏联最大城市 `id` 格式：`soviet-largest-cities-当时城市英文slug`，例如 `soviet-largest-cities-moscow`、`soviet-largest-cities-leningrad`。
 - 日期字段使用 `YYYY-MM-DD`；日期时间使用 ISO 8601 并带时区偏移，例如 `2026-11-25T19:30:00+08:00`。
@@ -225,3 +226,28 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - 基辅、哈尔科夫的英文罗马化由苏联时期的 Kiev、Kharkov 改为乌克兰官方拼写 Kyiv、Kharkiv，中文不变。
 - 1989 年为苏联最后一次全联盟普查；十城分属 5 个加盟共和国：俄罗斯 5、乌克兰 2，乌兹别克、白俄罗斯、格鲁吉亚各 1。
 - 人口与变化率均按原表口径，未做外部调整；变化率经重算核对无误。
+
+## 八、womens-world-cup-bid-venue（女足世界杯申办赛场）
+
+记录 2031 与 2035 两届女足世界杯申办方案中的候选赛场，含申办年份、主办方、城市、中英文场名、容量与赛场评分。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `申办年份-场馆英文slug`，全局唯一 |
+| bid_year | integer | 是 | 申办届次年份，`2031` 或 `2035` |
+| host_zh | string | 是 | 主办方：美国 / 墨西哥 / 哥斯达黎加 / 牙买加（2031）；英格兰 / 北爱尔兰 / 苏格兰 / 威尔士（2035） |
+| city_zh | string | 是 | 所在城市，`纽约/新泽西` 表示联合举办城市 |
+| venue_zh | string | 是 | 赛场中文名，保留原文（含「在建」标注） |
+| venue_en | string | 是 | 赛场英文名，与 raw 层一致 |
+| capacity | integer | 是 | 容量，单位：人；由 raw 层带千分位的字符串转整数 |
+| venue_rating | number | 是 | 赛场评分，取值 0–5，按用户提供清单原样收录 |
+| notes_zh | string \| null | 否 | 补充说明，如在建、现用名差异 |
+| updated_at | string | 是 | 最后核对日期 |
+
+存储与口径约定：
+
+- 共 39 条记录：2031 年申办 20 条（美国 14、墨西哥 4、哥斯达黎加 1、牙买加 1），2035 年申办 19 条（英格兰 14、北爱尔兰 1、苏格兰 2、威尔士 2）。
+- `normalized/womens-world-cup-bid-venues/` 按申办年份拆分为 2 个 JSON 数组文件（`2031-bid-venues.json`、`2035-bid-venues.json`），`index.csv` 为全部记录总表。
+- `bid_year` 由主办方推导：中北美及加勒比主办方归 2031，英国四地区归 2035；raw 层不添加该列，原样保留用户提供的六列。
+- 赛场评分按来源清单原样收录，当前未附评分口径或发布方；如后续取得来源，在 `notes_zh` 或本节补充说明。
+- 华盛顿 `New RFK Stadium` 原文标注「在建」，墨西哥城条目中文沿用「阿兹特克体育场」、英文为现用名 `Estadio Banorte`，均在 `notes_zh` 说明。
