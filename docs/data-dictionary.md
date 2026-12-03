@@ -16,15 +16,13 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 
 ## 一、ID 规则
 
-- 所有 `id` 使用小写英文 slug，单词间用连字符 `-` 连接，例如 `j1-league`、`old-trafford`。
-- 联赛、球队、场馆的 `id` 一经分配不可更改；实体改名时只修改名称字段。
-- 比赛 `id` 格式：`YYYY-MM-DD-主队id-客队id`，例如 `2026-11-25-team-a-team-b`。
+- 所有 `id` 使用小写英文 slug，单词间用连字符 `-` 连接，例如 `literature-edinburgh`。
+- `id` 一经分配不可更改；实体改名时只修改名称字段。
 - 奥运主办城市选举 `id` 格式：`届次年份-summer/winter`，例如 `1936-summer`、`2022-winter`。
 - 世界杯申办投票文件 `id` 格式：`YYYY-world-cup-bid`。
 - 女足世界杯申办投票文件 `id` 格式：`YYYY-womens-world-cup-bid`。
 - UNESCO 创意城市 `id` 格式：`类别slug-城市英文slug`；城市 slug 去除重音符、非字母数字统一转连字符，例如 `literature-edinburgh`、`music-ghent`、`crafts-folk-art-santa-fe`。
 - 苏联最大城市 `id` 格式：`soviet-largest-cities-当时城市英文slug`，例如 `soviet-largest-cities-moscow`、`soviet-largest-cities-leningrad`。
-- 引用字段（`league_id`、`stadium_id`、`home_team_id` 等）必须指向已存在的记录 `id`。
 - 日期字段使用 `YYYY-MM-DD`；日期时间使用 ISO 8601 并带时区偏移，例如 `2026-11-25T19:30:00+08:00`。
 - 暂缺的字段统一填 `null`，不要留空字符串或自行编造。
 
@@ -33,74 +31,9 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | id | string | 全局唯一标识，slug 格式 |
-| sport | string | 项目：`football` / `basketball` |
 | updated_at | string | 数据最后核对日期，`YYYY-MM-DD` |
 
-## 三、league（联赛）
-
-| 字段 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| id | string | 是 | 联赛唯一标识 |
-| name_zh | string | 是 | 中文名称 |
-| name_en | string | 是 | 英文名称 |
-| sport | string | 是 | 所属项目 |
-| country | string | 是 | 国家/地区 |
-| confederation | string | 否 | 所属足联：AFC / UEFA / CONMEBOL / CONCACAF / CAF / OFC / FIBA |
-| level | string | 否 | 联赛级别，如「顶级」「次级」 |
-| founded | integer \| null | 否 | 创办年份 |
-| updated_at | string | 是 | 最后核对日期 |
-
-## 四、team（球队）
-
-| 字段 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| id | string | 是 | 球队唯一标识 |
-| name_zh | string | 是 | 中文名称 |
-| name_en | string | 是 | 英文名称 |
-| sport | string | 是 | 所属项目 |
-| league_id | string | 是 | 当前所属联赛 id |
-| stadium_id | string \| null | 否 | 主场场馆 id |
-| city | string | 否 | 所在城市 |
-| country | string | 否 | 国家/地区 |
-| founded | integer \| null | 否 | 成立年份 |
-| crest_path | string \| null | 否 | 队徽文件相对路径，如 `assets/crests/xxx.png` |
-| updated_at | string | 是 | 最后核对日期 |
-
-## 五、stadium（场馆）
-
-| 字段 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| id | string | 是 | 场馆唯一标识 |
-| name_zh | string | 是 | 中文名称 |
-| name_en | string | 是 | 英文名称 |
-| city | string | 是 | 所在城市 |
-| country | string | 是 | 国家/地区 |
-| capacity | integer | 是 | 场馆容量，单位：人 |
-| opened | integer \| null | 否 | 落成年份 |
-| surface | string \| null | 否 | 场地表面：grass / hybrid / artificial / hardwood |
-| photo_path | string \| null | 否 | 照片相对路径，如 `assets/stadium-photos/xxx.jpg` |
-| coordinates | object \| null | 否 | 经纬度，含 `lat`、`lng` |
-| tenant_ids | string[] | 否 | 入驻球队 id 列表 |
-| updated_at | string | 是 | 最后核对日期 |
-
-## 六、match（比赛）
-
-| 字段 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| id | string | 是 | 比赛标识，`YYYY-MM-DD-主队-客队` |
-| kickoff | string | 是 | 开球时间，ISO 8601 带时区 |
-| sport | string | 是 | 所属项目 |
-| league_id | string | 是 | 所属联赛 id |
-| home_team_id | string | 是 | 主队 id |
-| away_team_id | string | 是 | 客队 id |
-| status | string | 是 | scheduled / finished / postponed / cancelled |
-| home_score | integer \| null | 否 | 主队进球/得分 |
-| away_score | integer \| null | 否 | 客队进球/得分 |
-| stadium_id | string \| null | 否 | 比赛场馆 id |
-| attendance | integer \| null | 否 | 上座人数，单位：人 |
-| updated_at | string | 是 | 最后核对日期 |
-
-## 七、olympic-host-election（奥运主办城市选举）
+## 三、olympic-host-election（奥运主办城市选举）
 
 | 字段 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
@@ -130,7 +63,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - `mail`：邮寄表决
 - `no_election`：未举行主办地选举
 
-## 八、world-cup-bid-vote（世界杯申办投票）
+## 四、world-cup-bid-vote（世界杯申办投票）
 
 整个文件描述一次世界杯主办权投票事件，含元信息、结果统计与全部选票记录。
 
@@ -176,7 +109,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - `N`：选择「两个申办都不支持」（None of the bids），计入有效票
 - `A`：弃权（Abstained），不计入有效票
 
-## 九、womens-world-cup-bid-vote（女足世界杯申办投票）
+## 五、womens-world-cup-bid-vote（女足世界杯申办投票）
 
 整个文件描述一次女足世界杯主办权投票事件，含元信息、申办方、结果统计、全部选票记录与数据质量说明。
 
@@ -228,7 +161,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 
 数据质量约定：当原始数据与 FIFA 官方逐协会记录不一致时，`normalized` 层按官方口径修正，并在 `data_quality_notes` 中逐条说明；`raw` 层始终原样保留，不做改动。
 
-## 十、unesco-creative-city（UNESCO 创意城市）
+## 六、unesco-creative-city（UNESCO 创意城市）
 
 记录 UNESCO 创意城市网络（Creative Cities Network，2004 年启动）成员的创意领域、城市、国家与命名年份。称号为永久称号。
 
@@ -264,7 +197,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - 概念区分：UNESCO「世界图书之都」（World Book Capital）为每年一个、为期一年的独立项目，不属于本表，不并入。
 - 官方不同来源对总记录数存在 407/408 的口径差异（含历史领域记录与更新时间差）；本表按「当前领域」合并为 405 个唯一城市，不补造未公布城市。
 
-## 十一、soviet-largest-city（1989 年苏联十大城市）
+## 七、soviet-largest-city（1989 年苏联十大城市）
 
 记录 1989 年苏联人口普查中人口最多的十个城市，含当时名称、现用名、当时加盟共和国、现属国家与 1979/1989 两次普查人口。
 
