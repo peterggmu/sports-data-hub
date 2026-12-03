@@ -4,8 +4,8 @@
   "description": "中央注册表：normalized 目录保持物理平铺，不设领域子目录；在此登记每个数据集的逻辑领域、记录数与各类路径，实现物理扁平、逻辑可分类。",
   "default_branch": "main",
   "source_type": "self-collected",
-  "updated_at": "2026-11-26",
-  "dataset_count": 5,
+  "updated_at": "2026-12-03",
+  "dataset_count": 6,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -53,6 +53,20 @@
       "raw_dir": "data/raw/self-collected/womens-world-cup-bid-votes",
       "source_type": "self-collected",
       "updated_at": "2026-11-25"
+    },
+    {
+      "id": "womens-world-cup-bid-venues",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "2031/2035 女足世界杯申办赛场",
+      "status": "active",
+      "record_count": 39,
+      "normalized_dir": "data/normalized/womens-world-cup-bid-venues",
+      "index_path": "data/normalized/womens-world-cup-bid-venues/index.csv",
+      "schema_path": "data/schemas/womens-world-cup-bid-venue.schema.json",
+      "raw_dir": "data/raw/self-collected/womens-world-cup-bid-venues",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-03"
     },
     {
       "id": "unesco-creative-cities",
