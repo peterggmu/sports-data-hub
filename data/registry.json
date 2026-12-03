@@ -25,7 +25,13 @@
       "raw_dir": "data/raw/self-collected/olympic-host-elections",
       "source_type": "self-collected",
       "updated_at": "2026-11-25",
-      "license": "CC-BY-4.0"
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "third-party-text",
+        "origin": "中文公开资料整理，投票摘要按原文逐字保留",
+        "note": "投票摘要为表述性文字而非纯事实；上游具体出处未在仓库中记录，待补。引用时请回溯原始资料。",
+        "risk": "表述性内容"
+      }
     },
     {
       "id": "world-cup-bid-votes",
@@ -40,7 +46,13 @@
       "raw_dir": "data/raw/self-collected/world-cup-bid-votes",
       "source_type": "self-collected",
       "updated_at": "2026-11-25",
-      "license": "CC-BY-4.0"
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "official-facts",
+        "origin": "FIFA 官方逐协会投票记录的公开事实",
+        "note": "数据字典：与 FIFA 官方逐协会记录不一致时按官方口径修正，raw 层原样保留。非商业参考用途，不暗示 FIFA 背书。",
+        "risk": "官方口径 / 非背书"
+      }
     },
     {
       "id": "womens-world-cup-bid-votes",
@@ -55,7 +67,13 @@
       "raw_dir": "data/raw/self-collected/womens-world-cup-bid-votes",
       "source_type": "self-collected",
       "updated_at": "2026-11-25",
-      "license": "CC-BY-4.0"
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "official-facts",
+        "origin": "FIFA 官方逐协会投票记录的公开事实",
+        "note": "数据字典：与 FIFA 官方逐协会记录不一致时按官方口径修正，raw 层原样保留。非商业参考用途，不暗示 FIFA 背书。",
+        "risk": "官方口径 / 非背书"
+      }
     },
     {
       "id": "womens-world-cup-bid-venues",
@@ -70,7 +88,13 @@
       "raw_dir": "data/raw/self-collected/womens-world-cup-bid-venues",
       "source_type": "self-collected",
       "updated_at": "2026-12-03",
-      "license": "CC-BY-4.0"
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "unattributed-list",
+        "origin": "用户提供的申办赛场清单",
+        "note": "赛场评分按来源清单原样收录，未附评分口径或发布方；出处未在仓库中记录，待补。如为第三方评分，引用前应取得授权。",
+        "risk": "来源未详"
+      }
     },
     {
       "id": "u17-world-cup-2026-squads",
@@ -85,7 +109,13 @@
       "raw_dir": "data/raw/self-collected/u17-world-cup-2026-squads",
       "source_type": "self-collected",
       "updated_at": "2026-12-03",
-      "license": "CC-BY-4.0"
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "official-personal-data",
+        "origin": "FIFA U-17 World Cup Qatar 2026 官方名单 PDF v1（2026-11-30 16:58 UTC）",
+        "note": "含球员姓名、出生日期、俱乐部、身高等个人数据。仅作事实性非商业参考；不暗示 FIFA 背书，未使用其标志、照片或页面设计。商用或再发布请自行核对 FIFA 条款。",
+        "risk": "个人数据 / 官方来源"
+      }
     },
     {
       "id": "unesco-creative-cities",
@@ -100,7 +130,13 @@
       "raw_dir": "data/raw/self-collected/unesco-creative-cities",
       "source_type": "self-collected",
       "updated_at": "2026-11-25",
-      "license": "CC0-1.0"
+      "license": "CC0-1.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "UNESCO 创意城市网络公开的成员名单（城市、国家、领域、年份）",
+        "note": "仅事实字段 + 本仓库中文译名与 Schema；未复制 UNESCO 官方数据集（CC BY-SA 4.0）的描述性文本或图像。CC0 不覆盖 UNESCO 官方原文。",
+        "risk": "事实 + 自有整理"
+      }
     },
     {
       "id": "soviet-largest-cities",
@@ -115,7 +151,13 @@
       "raw_dir": "data/raw/self-collected/soviet-largest-cities",
       "source_type": "self-collected",
       "updated_at": "2026-11-26",
-      "license": "CC-BY-4.0"
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "1989 年苏联全联盟人口普查的公开事实",
+        "note": "人口数据按原表口径，变化率经重算核对；现用名与罗马化按通行官方拼写整理。",
+        "risk": "事实 + 自有整理"
+      }
     }
   ],
   "licenses": {

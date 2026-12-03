@@ -153,6 +153,22 @@
 | 体育与社会主题 6 个数据集 | CC BY 4.0 | 注明来源 `peterggmu/sports-data-hub`、附许可证链接、说明是否修改 |
 | `unesco-creative-cities` | CC0 1.0 | 无需署名，可自由复制、改编、再发布，无需说明修改 |
 
+**逐集来源 / Per-dataset provenance**
+
+> [!IMPORTANT]
+> 本表披露的是**仓库内记录的来源**，不是法律意见。数据来自公开事实与自行整理；凡含第三方表述、清单或个人数据的裁判与再发布，请自行回溯上游条款。
+
+| 数据集 / Dataset | 来源类型 | 需要留意 / Note |
+| --- | --- | --- |
+| olympic-host-elections | 中文公开资料整理 | 投票摘要为**表述性文字、按原文逐字保留**；具体上游出处未记录，引用请回溯 |
+| world-cup-bid-votes / womens-world-cup-bid-votes | FIFA 官方投票口径 | 仅公开投票事实；非商业参考，不暗示 FIFA 背书 |
+| womens-world-cup-bid-venues | 用户提供的清单 | **赛场评分未附发布方与口径**，出处待补；若为第三方评分，商用前需授权 |
+| u17-world-cup-2026-squads | FIFA 官方名单 PDF v1 | 含球员姓名、出生日期等**个人数据**；仅事实性非商业参考，未用其标志与图片 |
+| unesco-creative-cities | UNESCO 公开成员名单 | 仅事实字段 + 自有中文译名与 Schema，未复制官方描述文本 |
+| soviet-largest-cities | 1989 年苏联人口普查 | 普查事实，变化率经重算核对 |
+
+完整来源与风险标注写在 [`data/registry.json`](data/registry.json) 每个数据集的 `source` 字段。
+
 **为什么 UNESCO 这份是 CC0？** 本表只收录城市、国家、命名年份与创意领域等**事实性信息**——事实本身通常不受著作权保护；中文译名、稳定 ID 与 Schema 是本仓库的整理成果。UNESCO 官方数据集采用 CC BY-SA 4.0，但本仓库未复制其描述性文字或图像，故可对整理后的成果作公共领域奉献。
 
 > [!IMPORTANT]

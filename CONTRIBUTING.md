@@ -32,7 +32,7 @@
 
 1. **raw 层只追加**：原始采集结果按 `data/raw/self-collected/<数据集 slug>/<日期>` 存放，永不覆盖，便于回溯重跑。
 2. **normalized 是唯一事实来源**：按 Schema 清洗后的记录才是正式数据；每个数据集目录必须满足「实体目录标准构成」——必备 `index.csv` 总表、一个或多个 JSON 数据文件，并在 `data/schemas/` 下有对应 Schema。
-3. **注册表必须同步**：`data/registry.json` 中登记 `domain`、`record_count`、`normalized_dir`、`index_path`、`schema_path`、`raw_dir`、`license`；`index.csv` 的数据行数必须与 `record_count` 完全一致。不允许出现未登记的 normalized 数据集目录。
+3. **注册表必须同步**：`data/registry.json` 中登记 `domain`、`record_count`、`normalized_dir`、`index_path`、`schema_path`、`raw_dir`、`license`、`source`；`index.csv` 的数据行数必须与 `record_count` 完全一致。不允许出现未登记的 normalized 数据集目录。
 4. **ID 一经分配不可更改**：统一使用小写英文 slug，实体改名时只修改名称字段；各数据集的 ID 格式见数据字典「ID 规则」。
 5. **字段规范**：暂缺字段统一填 `null`，不留空字符串、不自行编造；日期用 `YYYY-MM-DD`，日期时间用带时区偏移的 ISO 8601。
 6. **提交信息写明数据范围与来源**（README 第 06 节要求）。
@@ -59,6 +59,8 @@
 | `unesco-creative-cities` | CC0 1.0 | 无需署名，可自由复制、改编、再发布 |
 
 新增数据集默认 **CC BY 4.0**。仅在数据只含事实性信息、且未复制上游受版权保护的表述时，才可标 CC0；理由须写入 Issue 或 PR 说明，并同步 README 与注册表。
+
+**来源必须披露**：新增数据集须在 `registry.json` 填 `source`（类型、来源、注意事项、风险）。**查不到的来源就写「未在仓库中记录」，不要编造**；含第三方表述、评分清单或个人数据时，须在 `note` 中标明引用与再发布的限制。字段定义见[数据字典「来源与许可依据」](docs/data-dictionary.md)。
 
 *Licensed per dataset: CC BY 4.0 by default, CC0 1.0 for `unesco-creative-cities`. Add `license` to the registry when introducing a dataset.*
 
