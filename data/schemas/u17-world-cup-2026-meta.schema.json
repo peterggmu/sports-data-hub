@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/u17-world-cup-2026-meta.schema.json",
+  "title": "U17WorldCup2026Meta",
+  "type": "object",
+  "required": [
+    "dataset",
+    "pdf_version",
+    "tournament_dates",
+    "teams_in_document",
+    "players_extracted",
+    "coaches_extracted",
+    "data_gap",
+    "updated_at"
+  ],
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pdf_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tournament_dates": {
+      "type": "string",
+      "minLength": 1
+    },
+    "teams_in_document": {
+      "type": "integer",
+      "const": 48
+    },
+    "players_extracted": {
+      "type": "integer",
+      "const": 1008
+    },
+    "coaches_extracted": {
+      "type": "integer",
+      "const": 48
+    },
+    "data_gap": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}
