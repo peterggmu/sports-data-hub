@@ -1,0 +1,65 @@
+name: 数据勘误 / Data correction
+description: 报告某条记录中的错误，并附上可核对的来源出处
+title: "[勘误] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先查阅 [数据字典](https://github.com/peterggmu/sports-data-hub/blob/main/docs/data-dictionary.md) 与 [中央注册表](https://github.com/peterggmu/sports-data-hub/blob/main/data/registry.json)。
+        *Please check the data dictionary and the central registry before filing.*
+  - type: dropdown
+    id: dataset
+    attributes:
+      label: 数据集 / Dataset
+      description: 从中央注册表中选择对应的数据集 slug
+      options:
+        - olympic-host-elections
+        - world-cup-bid-votes
+        - womens-world-cup-bid-votes
+        - womens-world-cup-bid-venues
+        - u17-world-cup-2026-squads
+        - unesco-creative-cities
+        - soviet-largest-cities
+    validations:
+      required: true
+  - type: input
+    id: record_id
+    attributes:
+      label: 记录 id / Record id
+      placeholder: "例如 1936-summer"
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: 字段 / Field
+      placeholder: "例如 host_city_zh"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前值 / Current value
+      description: 仓库中现在的值
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 应为 / Expected value
+      description: 更正值，并简要说明更正理由
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 来源出处 / Source
+      description: 可核对的来源链接或文献信息
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明 / Notes
+    validations:
+      required: false

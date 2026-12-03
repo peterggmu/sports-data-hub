@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">sports-data-hub</title>
+  <desc id="desc">结构化参考数据 / A schema-backed reference database · 07 datasets · 1,937 records · 03 domains</desc>
+  <rect width="1200" height="300" fill="#0D1117"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#E6EDF3"/>
+  <text x="72" y="68" font-family="PingFang SC, STHeiti, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="4" fill="#8B949E">PETE RGGMU  /  OPEN DATA</text>
+  <text x="72" y="142" font-family="PingFang SC, STHeiti, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" fill="#E6EDF3">结构化参考数据</text>
+  <text x="72" y="182" font-family="PingFang SC, STHeiti, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif" font-size="20" fill="#8B949E">A schema-backed reference database</text>
+  <line x1="72" y1="216" x2="1128" y2="216" stroke="#30363D" stroke-width="1"/>
+  <text x="72" y="254" font-family="PingFang SC, STHeiti, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#E6EDF3">07 DATASETS  ·  1,937 RECORDS  ·  03 DOMAINS  ·  CSV / JSON  ·  CC BY 4.0</text>
+  <text x="1128" y="160" text-anchor="end" font-family="PingFang SC, STHeiti, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif" font-size="128" font-weight="600" fill="#1B222B">07</text>
+</svg>

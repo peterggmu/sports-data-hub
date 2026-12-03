@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 数据字典与规则说明 / Data dictionary
+    url: https://github.com/peterggmu/sports-data-hub/blob/main/docs/data-dictionary.md
+    about: 提交前请先查阅字段规范、ID 规则与实体目录标准构成

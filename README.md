@@ -1,8 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/peterggmu/sports-data-hub/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/peterggmu/sports-data-hub/main/assets/banner-light.svg" alt="sports-data-hub · 结构化参考数据" width="1200">
+</picture>
+
 <div align="center">
-
-# sports-data-hub
-
-### *A general-purpose, schema-backed reference database.*
 
 <sub>体育 · 文化 · 社会主题的结构化参考数据 &nbsp;/&nbsp; Structured reference data on sport, culture &amp; society</sub>
 
@@ -29,7 +30,47 @@
 
 <br>
 
-## 02 &nbsp; 组织方式：物理平铺 + 中央注册表 / Structure
+## 02 &nbsp; 数据概览 / At a glance
+
+| 领域 / Domain | 数据集 / Datasets | 记录 / Records | 占比 / Share |
+| --- | ---: | ---: | ---: |
+| 体育 / Sports | 5 | 1,521 | 78.5% |
+| 文化 / Culture | 1 | 406 | 21.0% |
+| 社会 / Society | 1 | 10 | 0.5% |
+| **合计 / Total** | **7** | **1,937** | **100%** |
+
+<sub>占比按记录数计算 · 数据快照 2026.12 · 以 data/registry.json 为准 / Share by record count; 2026.12 snapshot.</sub>
+
+<br>
+
+## 03 &nbsp; 快速取数 / Quick start
+
+中央注册表是浏览全库的唯一入口——先查它，再取数据。
+
+```bash
+curl -sL https://raw.githubusercontent.com/peterggmu/sports-data-hub/main/data/registry.json \
+  | jq -r '.datasets[] | "\(.id)\t\(.domain)\t\(.record_count)"'
+```
+
+直接读某个数据集的总表：
+
+```python
+import csv, io, urllib.request
+
+url = ("https://raw.githubusercontent.com/peterggmu/sports-data-hub/main/"
+       "data/normalized/olympic-host-elections/index.csv")
+with urllib.request.urlopen(url) as r:
+    rows = list(csv.DictReader(io.StringIO(r.read().decode("utf-8-sig"))))
+print(len(rows), "records;", "columns:", list(rows[0]))
+```
+
+也可以 `git clone https://github.com/peterggmu/sports-data-hub.git` 后读本地 `data/normalized/<slug>/index.csv`。字段名与 ID 规则见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。
+
+*The central registry is the entry point. Every normalised dataset ships an index.csv plus JSON files validated against its schema.*
+
+<br>
+
+## 04 &nbsp; 组织方式：物理平铺 + 中央注册表 / Structure
 
 - `data/normalized/` 下所有数据集**平铺存放，不设领域子目录**，保持路径短、结构扁平。
 - 每个数据集的逻辑领域（体育 / 文化 / 社会）、记录数与各类路径，统一登记在中央注册表 [`data/registry.json`](data/registry.json)，实现「物理扁平、逻辑可分类」。
@@ -37,7 +78,7 @@
 
 <br>
 
-## 03 &nbsp; 数据集清单 / Datasets
+## 05 &nbsp; 数据集清单 / Datasets
 
 | 目录 / Dataset | 中文名 / Name | 领域 / Domain | 记录数 / Records |
 | --- | --- | --- | --- |
@@ -51,10 +92,13 @@
 
 <br>
 
-## 04 &nbsp; 目录结构 / Layout
+## 06 &nbsp; 目录结构 / Layout
 
 ```
 sports-data-hub/
+├── assets/               # README 头图与社交预览图
+├── .github/
+│   └── ISSUE_TEMPLATE/   # 数据勘误 / 新数据集建议 表单
 ├── data/
 │   ├── registry.json     # 中央数据集注册表（领域、记录数、路径、更新日期）
 │   ├── raw/              # 原始采集数据（只追加、不修改），按 来源/主题/日期 组织
@@ -72,7 +116,7 @@ sports-data-hub/
 
 <br>
 
-## 05 &nbsp; 分层规则 / Layers
+## 07 &nbsp; 分层规则 / Layers
 
 1. **raw**：原样保存采集结果，永不覆盖，便于回溯重跑。
 2. **normalized**：按 Schema 清洗后的记录，是唯一事实来源。每个数据集目录遵循统一的「实体目录标准构成」（必备 `index.csv` 总表、一个或多个 JSON 数据文件，并在 `data/schemas/` 有对应 Schema），详见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。
@@ -80,7 +124,7 @@ sports-data-hub/
 
 <br>
 
-## 06 &nbsp; 数据更新流程 / Update Workflow
+## 08 &nbsp; 数据更新流程 / Update Workflow
 
 1. 新数据先入 `data/raw/`；
 2. 按 `docs/data-dictionary.md` 清洗，并通过 `data/schemas/` 下对应 Schema 校验；
@@ -90,10 +134,11 @@ sports-data-hub/
 
 <br>
 
-## 07 &nbsp; 文档 / Documents
+## 09 &nbsp; 文档与贡献 / Documents & Contributing
 
 - 数据字典与 ID 规则：[`docs/data-dictionary.md`](docs/data-dictionary.md)
 - 中央数据集注册表：[`data/registry.json`](data/registry.json)
+- 贡献指南：[`CONTRIBUTING.md`](CONTRIBUTING.md)
 - 奥运主办城市选举总表：[`data/normalized/olympic-host-elections/index.csv`](data/normalized/olympic-host-elections/index.csv)
 - 2026 世界杯申办投票明细：[`data/normalized/world-cup-bid-votes/index.csv`](data/normalized/world-cup-bid-votes/index.csv)
 - 2027 女足世界杯申办投票明细：[`data/normalized/womens-world-cup-bid-votes/index.csv`](data/normalized/womens-world-cup-bid-votes/index.csv)
@@ -103,9 +148,17 @@ sports-data-hub/
 - 苏联十大城市总表：[`data/normalized/soviet-largest-cities/index.csv`](data/normalized/soviet-largest-cities/index.csv)
 - Schema 目录：[`data/schemas/`](data/schemas/)
 
+**参与方式 / Get involved**
+
+| 想做的事 | 入口 |
+| --- | --- |
+| 报告一条数据错误 | [提交数据勘误](https://github.com/peterggmu/sports-data-hub/issues/new/choose) |
+| 建议收录新数据集 | [提交新数据集建议](https://github.com/peterggmu/sports-data-hub/issues/new/choose) |
+| 直接提交数据更新 | 先读 [`CONTRIBUTING.md`](CONTRIBUTING.md)，再发 PR |
+
 <br>
 
-## 08 &nbsp; 许可与引用 / License & Citation
+## 10 &nbsp; 许可与引用 / License & Citation
 
 本仓库数据采用 [CC BY 4.0（署名 4.0 国际）](LICENSE) 许可。转载、改编或再发布时，请注明来源为 `peterggmu/sports-data-hub`、提供许可证链接，并说明是否作了修改。
 
@@ -119,4 +172,4 @@ sports-data-hub/
 
 ---
 
-<div align="center"><sub>peterggmu &nbsp;·&nbsp; 开放数据 / Open Data &nbsp;·&nbsp; CC BY 4.0</sub></div>
+<div align="center"><sub>peterggmu &nbsp;·&nbsp; 开放数据 / Open Data &nbsp;·&nbsp; CC BY 4.0 &nbsp;·&nbsp; Set in plain Markdown.</sub></div>
