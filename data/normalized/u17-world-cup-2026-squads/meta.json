@@ -1,0 +1,10 @@
+{
+  "dataset": "FIFA U-17 World Cup Qatar 2026 - Squad Lists",
+  "pdf_version": "Version 1, Monday 30 November 2026 16:58 UTC",
+  "tournament_dates": "19 November 2026 - 13 December 2026",
+  "teams_in_document": 48,
+  "players_extracted": 1008,
+  "coaches_extracted": 48,
+  "data_gap": "None - all 48 teams complete; USA removed and Dominican Republic squad now listed",
+  "updated_at": "2026-12-03"
+}
