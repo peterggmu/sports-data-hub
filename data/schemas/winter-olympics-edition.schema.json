@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/winter-olympics-edition.schema.json",
+  "title": "WinterOlympicsEdition",
+  "description": "一条记录代表一届冬季奥林匹克运动会（含因二战取消的 1940、1944），含主办地、宣布开幕者、赛期与参赛规模、项目设置。",
+  "type": "object",
+  "required": [
+    "id",
+    "year",
+    "host_country_zh",
+    "host_city_zh",
+    "host_country_en",
+    "host_city_en",
+    "held",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^winter-olympics-[0-9]{4}$",
+      "description": "稳定标识：winter-olympics-年份。"
+    },
+    "edition": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 25,
+      "description": "国际奥委会正式届次；取消的届次为 null。"
+    },
+    "year": {
+      "type": "integer",
+      "description": "举办年份（取消届次为原定年份）。"
+    },
+    "host_country_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "主办国中文名。"
+    },
+    "host_city_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "主办城市中文名。"
+    },
+    "declarer_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "宣布开幕者中文姓名及职务；取消届次为 null。"
+    },
+    "start_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "赛期开始，YYYY-MM-DD；取消为 null。"
+    },
+    "end_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "赛期结束，YYYY-MM-DD；取消为 null。"
+    },
+    "noc_participating": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "参赛国家及地区（NOC）数；取消为 null。"
+    },
+    "athletes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "参赛运动员人数；取消为 null。"
+    },
+    "sports": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "大项（sports）数；取消为 null。"
+    },
+    "disciplines": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "分项（disciplines）数，对应原表「大项」列；取消为 null。"
+    },
+    "events": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "小项（events）数，对应原表「小项」列；取消为 null。"
+    },
+    "host_country_en": {
+      "type": "string",
+      "minLength": 1,
+      "description": "主办国英文名。"
+    },
+    "host_city_en": {
+      "type": "string",
+      "minLength": 1,
+      "description": "主办城市英文名。"
+    },
+    "held": {
+      "type": "boolean",
+      "description": "是否实际举办。"
+    },
+    "notes_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "补充说明。"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

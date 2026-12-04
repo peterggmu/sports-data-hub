@@ -5,7 +5,7 @@
   "default_branch": "main",
   "source_type": "self-collected",
   "updated_at": "2026-12-05",
-  "dataset_count": 8,
+  "dataset_count": 9,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -178,6 +178,27 @@
         "origin": "德国杯（Tschammer-Pokal 1935–1943 / DFB-Pokal 1952/53–2025/26）历届冠军公开事实，用户整理清单经 DFB 官方及公开赛果核对补全，2021/22–2025/26 近期赛果据 DFB 官网确认",
         "note": "仅冠军球队与赛季等事实字段 + 本仓库中文译名与 Schema；已去除原清单中的夺冠次数括号与参考标记，夺冠次数改存 titles 字段。非商业参考，不暗示 DFB 背书。",
         "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "winter-olympics-editions",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "冬季奥林匹克运动会历届",
+      "status": "active",
+      "record_count": 27,
+      "normalized_dir": "data/normalized/winter-olympics-editions",
+      "index_path": "data/normalized/winter-olympics-editions/index.csv",
+      "schema_path": "data/schemas/winter-olympics-edition.schema.json",
+      "raw_dir": "data/raw/self-collected/winter-olympics-editions",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-05",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "历届冬季奥林匹克运动会公开事实（1924–2026，含取消的 1940、1944），参赛规模与项目数按国际奥委会口径整理，2026 米兰-科尔蒂纳赛果据 olympics.com / DFB 等公开资料核对",
+        "note": "仅主办地、赛期、参赛国家及地区数、运动员数、项目设置等事实字段 + 本仓库中文译名与 Schema；运动员与 NOC 计数各来源略有出入，本表统一采用 IOC 口径并在数据字典说明。非商业参考，不暗示 IOC 背书。",
+        "risk": "官方口径 / 非背书"
       }
     }
   ],

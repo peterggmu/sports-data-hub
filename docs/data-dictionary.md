@@ -46,6 +46,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - UNESCO 创意城市 `id` 格式：`类别slug-城市英文slug`；城市 slug 去除重音符、非字母数字统一转连字符，例如 `literature-edinburgh`、`music-ghent`、`crafts-folk-art-santa-fe`。
 - 苏联最大城市 `id` 格式：`soviet-largest-cities-当时城市英文slug`，例如 `soviet-largest-cities-moscow`、`soviet-largest-cities-leningrad`。
 - 德国杯历届冠军 `id` 格式：`dfb-pokal-winners-赛季slug`，单年赛季 `1935`→`dfb-pokal-winners-1935`，赛季制 `1952/53`→`dfb-pokal-winners-1952-53`（斜杠转连字符）。
+- 冬季奥运会历届 `id` 格式：`winter-olympics-年份`，例如 `winter-olympics-1924`、`winter-olympics-2026`；因二战取消的 1940、1944 以原定年份入表，`edition` 为 `null`、`held` 为 `false`。
 - 日期字段使用 `YYYY-MM-DD`；日期时间使用 ISO 8601 并带时区偏移，例如 `2026-11-25T19:30:00+08:00`。
 - 暂缺的字段统一填 `null`，不要留空字符串或自行编造。
 
@@ -343,3 +344,36 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - 名称规范化：`Borussia M.Gladbach` 统一为 `Borussia Mönchengladbach`；三届勒沃库森冠军统一为 `Bayer 04 Leverkusen`；云达不莱梅统一为 `Werder Bremen`。
 - 纠错与补全：原清单 `2010/12 多特蒙德` 应为 `2011/12`，已修正；补齐原清单缺失的 `1955/56 卡尔斯鲁厄` 及 `2021/22`–`2025/26` 近期赛果（RB 莱比锡、RB 莱比锡、勒沃库森、斯图加特、拜仁），近期冠军据 DFB 官网核对。
 - 冠军统计：共 26 支球队夺冠，拜仁慕尼黑 21 次居首，其后云达不莱梅 6 次，沙尔克04、多特蒙德、法兰克福各 5 次。
+
+## 十一、winter-olympics-edition（冬季奥林匹克运动会历届）
+
+记录历届冬季奥林匹克运动会，从 1924 年夏蒙尼首届到 2026 年米兰-科尔蒂纳第 25 届，含因二战取消的 1940、1944 两届，共 27 条记录（25 届已举办 + 2 届取消）。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `winter-olympics-年份`，全局唯一 |
+| edition | integer \| null | 否 | 国际奥委会正式届次（1–25）；取消届次为 `null` |
+| year | integer | 是 | 举办年份；取消届次为原定年份 |
+| host_country_zh | string | 是 | 主办国中文名 |
+| host_city_zh | string | 是 | 主办城市中文名 |
+| declarer_zh | string \| null | 否 | 宣布开幕者中文姓名及职务；取消届次为 `null` |
+| start_date | string \| null | 否 | 赛期开始 `YYYY-MM-DD`；取消为 `null` |
+| end_date | string \| null | 否 | 赛期结束 `YYYY-MM-DD`；取消为 `null` |
+| noc_participating | integer \| null | 否 | 参赛国家及地区（NOC）数；取消为 `null` |
+| athletes | integer \| null | 否 | 参赛运动员人数；取消为 `null` |
+| sports | integer \| null | 否 | 大项（sports）数；取消为 `null` |
+| disciplines | integer \| null | 否 | 分项（disciplines）数，对应原表「大项」列 |
+| events | integer \| null | 否 | 小项（events）数，对应原表「小项」列 |
+| host_country_en | string | 是 | 主办国英文名 |
+| host_city_en | string | 是 | 主办城市英文名 |
+| held | boolean | 是 | 是否实际举办（对应原表「举办」列） |
+| notes_zh | string \| null | 否 | 补充说明、改址/订正等 |
+| updated_at | string | 是 | 最后核对日期 |
+
+存储与口径约定：
+
+- **届次与取消**：战时取消的 1940、1944 不计入国际奥委会正式届次（`edition` 为 `null`、`held` 为 `false`）；1948 圣莫里茨为正式第 5 届。1940 主办权经历札幌→圣莫里茨→加尔米施-帕滕基兴的多次改授，最终以原定首站札幌入 `host_city`，并在 `notes_zh` 说明。
+- **列名映射**：原表「大项」实为分项数，映射到 `disciplines`；原表「小项」为小项（events）数，映射到 `events`；另按国际奥委会口径补充 `sports`（大项）。`参赛国家及地区`→`noc_participating`，`运动员人数`→`athletes`。
+- **纠错与补全**：1948 宣布开幕者由「恩里科·塞里奥」订正为 Enrico Celio（恩里科·塞利奥，瑞士联邦主席）；2002 盐湖城参赛国家及地区数按 IOC 口径由 78 订正为 77；2014 索契运动员数由 2887 订正为 2873；2018 平昌订正为 93 个 NOC、2922 名运动员；2022 北京补全运动员数 2898；2026 米兰-科尔蒂纳补全为 92 个 NOC、2917 名运动员、8 大项/16 分项/116 小项、宣布开幕者意大利总统塞尔焦·马塔雷拉。
+- **数据口径提示**：历届参赛规模与项目数存在 IOC 与维基百科、Olympedia 等来源的轻微出入，本表统一采用国际奥委会口径；不同来源的运动员计数可能因「报名数 / 实际入场数」等差异而不同。
+- 1924 年夏蒙尼原为「国际冬季运动周」，1926 年被国际奥委会追认为第一届冬奥会；自 1994 年起冬奥会与夏奥会错开两年交替举办。
