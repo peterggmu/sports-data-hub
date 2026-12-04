@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/dfb-pokal-winner.schema.json",
+  "title": "DfbPokalWinner",
+  "description": "一条记录代表德国杯（Tschammer-Pokal / DFB-Pokal）某一赛季的冠军，含赛季、冠军球队中英文名、所在城市与该队累计夺冠次数。",
+  "type": "object",
+  "required": [
+    "id",
+    "season",
+    "winner_en",
+    "winner_zh",
+    "city_zh",
+    "titles",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^dfb-pokal-winners-[0-9]{4}(-[0-9]{2})?$",
+      "description": "稳定标识：dfb-pokal-winners- + 赛季 slug（单年 1935，赛季制 1952/53→1952-53）。"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^(19[34][0-9]|(19|20)[0-9]{2}/[0-9]{2})$",
+      "description": "赛季。1935–1943 Tschammer-Pokal 用单年；1952/53 起 DFB-Pokal 用 YYYY/YY 赛季制。"
+    },
+    "winner_en": {
+      "type": "string",
+      "minLength": 1,
+      "description": "冠军球队英文名（官方通行拼写，已去除历史夺冠次数括号与参考标记）。"
+    },
+    "winner_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "冠军球队中文译名（已去除括号说明）。"
+    },
+    "city_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "冠军球队所在城市中文名。"
+    },
+    "titles": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "该球队截至本赛季的累计夺冠次数。"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

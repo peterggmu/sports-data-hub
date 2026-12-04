@@ -4,8 +4,8 @@
   "description": "中央注册表：normalized 目录保持物理平铺，不设领域子目录；在此登记每个数据集的逻辑领域、记录数与各类路径，实现物理扁平、逻辑可分类。",
   "default_branch": "main",
   "source_type": "self-collected",
-  "updated_at": "2026-12-03",
-  "dataset_count": 7,
+  "updated_at": "2026-12-05",
+  "dataset_count": 8,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -156,6 +156,27 @@
         "type": "public-facts",
         "origin": "1989 年苏联全联盟人口普查的公开事实",
         "note": "人口数据按原表口径，变化率经重算核对；现用名与罗马化按通行官方拼写整理。",
+        "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "dfb-pokal-winners",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "德国杯历届冠军",
+      "status": "active",
+      "record_count": 83,
+      "normalized_dir": "data/normalized/dfb-pokal-winners",
+      "index_path": "data/normalized/dfb-pokal-winners/index.csv",
+      "schema_path": "data/schemas/dfb-pokal-winner.schema.json",
+      "raw_dir": "data/raw/self-collected/dfb-pokal-winners",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-05",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "德国杯（Tschammer-Pokal 1935–1943 / DFB-Pokal 1952/53–2025/26）历届冠军公开事实，用户整理清单经 DFB 官方及公开赛果核对补全，2021/22–2025/26 近期赛果据 DFB 官网确认",
+        "note": "仅冠军球队与赛季等事实字段 + 本仓库中文译名与 Schema；已去除原清单中的夺冠次数括号与参考标记，夺冠次数改存 titles 字段。非商业参考，不暗示 DFB 背书。",
         "risk": "事实 + 自有整理"
       }
     }

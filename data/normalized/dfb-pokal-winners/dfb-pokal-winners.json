@@ -1,0 +1,749 @@
+[
+  {
+    "id": "dfb-pokal-winners-1935",
+    "season": "1935",
+    "winner_en": "1. FC Nürnberg",
+    "winner_zh": "纽伦堡",
+    "city_zh": "纽伦堡",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1936",
+    "season": "1936",
+    "winner_en": "VfB Leipzig",
+    "winner_zh": "莱比锡VfB",
+    "city_zh": "莱比锡",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1937",
+    "season": "1937",
+    "winner_en": "FC Schalke 04",
+    "winner_zh": "沙尔克04",
+    "city_zh": "盖尔森基兴",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1938",
+    "season": "1938",
+    "winner_en": "SK Rapid Wien",
+    "winner_zh": "维也纳快速",
+    "city_zh": "维也纳",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1939",
+    "season": "1939",
+    "winner_en": "1. FC Nürnberg",
+    "winner_zh": "纽伦堡",
+    "city_zh": "纽伦堡",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1940",
+    "season": "1940",
+    "winner_en": "Dresdner SC",
+    "winner_zh": "德累斯顿体育",
+    "city_zh": "德累斯顿",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1941",
+    "season": "1941",
+    "winner_en": "Dresdner SC",
+    "winner_zh": "德累斯顿体育",
+    "city_zh": "德累斯顿",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1942",
+    "season": "1942",
+    "winner_en": "TSV 1860 München",
+    "winner_zh": "慕尼黑1860",
+    "city_zh": "慕尼黑",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1943",
+    "season": "1943",
+    "winner_en": "First Vienna FC",
+    "winner_zh": "第一维也纳",
+    "city_zh": "维也纳",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1952-53",
+    "season": "1952/53",
+    "winner_en": "Rot-Weiss Essen",
+    "winner_zh": "红白埃森",
+    "city_zh": "埃森",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1953-54",
+    "season": "1953/54",
+    "winner_en": "VfB Stuttgart",
+    "winner_zh": "斯图加特",
+    "city_zh": "斯图加特",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1954-55",
+    "season": "1954/55",
+    "winner_en": "Karlsruher SC",
+    "winner_zh": "卡尔斯鲁厄",
+    "city_zh": "卡尔斯鲁厄",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1955-56",
+    "season": "1955/56",
+    "winner_en": "Karlsruher SC",
+    "winner_zh": "卡尔斯鲁厄",
+    "city_zh": "卡尔斯鲁厄",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1956-57",
+    "season": "1956/57",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1957-58",
+    "season": "1957/58",
+    "winner_en": "VfB Stuttgart",
+    "winner_zh": "斯图加特",
+    "city_zh": "斯图加特",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1958-59",
+    "season": "1958/59",
+    "winner_en": "Schwarz-Weiß Essen",
+    "winner_zh": "黑白埃森",
+    "city_zh": "埃森",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1959-60",
+    "season": "1959/60",
+    "winner_en": "Borussia Mönchengladbach",
+    "winner_zh": "门兴格拉德巴赫",
+    "city_zh": "门兴格拉德巴赫",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1960-61",
+    "season": "1960/61",
+    "winner_en": "Werder Bremen",
+    "winner_zh": "云达不来梅",
+    "city_zh": "不来梅",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1961-62",
+    "season": "1961/62",
+    "winner_en": "1. FC Nürnberg",
+    "winner_zh": "纽伦堡",
+    "city_zh": "纽伦堡",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1962-63",
+    "season": "1962/63",
+    "winner_en": "Hamburger SV",
+    "winner_zh": "汉堡",
+    "city_zh": "汉堡",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1963-64",
+    "season": "1963/64",
+    "winner_en": "TSV 1860 München",
+    "winner_zh": "慕尼黑1860",
+    "city_zh": "慕尼黑",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1964-65",
+    "season": "1964/65",
+    "winner_en": "Borussia Dortmund",
+    "winner_zh": "多特蒙德",
+    "city_zh": "多特蒙德",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1965-66",
+    "season": "1965/66",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1966-67",
+    "season": "1966/67",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1967-68",
+    "season": "1967/68",
+    "winner_en": "1. FC Köln",
+    "winner_zh": "科隆",
+    "city_zh": "科隆",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1968-69",
+    "season": "1968/69",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1969-70",
+    "season": "1969/70",
+    "winner_en": "Kickers Offenbach",
+    "winner_zh": "奥芬巴赫踢球者",
+    "city_zh": "美茵河畔奥芬巴赫",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1970-71",
+    "season": "1970/71",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 5,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1971-72",
+    "season": "1971/72",
+    "winner_en": "FC Schalke 04",
+    "winner_zh": "沙尔克04",
+    "city_zh": "盖尔森基兴",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1972-73",
+    "season": "1972/73",
+    "winner_en": "Borussia Mönchengladbach",
+    "winner_zh": "门兴格拉德巴赫",
+    "city_zh": "门兴格拉德巴赫",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1973-74",
+    "season": "1973/74",
+    "winner_en": "Eintracht Frankfurt",
+    "winner_zh": "法兰克福",
+    "city_zh": "法兰克福",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1974-75",
+    "season": "1974/75",
+    "winner_en": "Eintracht Frankfurt",
+    "winner_zh": "法兰克福",
+    "city_zh": "法兰克福",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1975-76",
+    "season": "1975/76",
+    "winner_en": "Hamburger SV",
+    "winner_zh": "汉堡",
+    "city_zh": "汉堡",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1976-77",
+    "season": "1976/77",
+    "winner_en": "1. FC Köln",
+    "winner_zh": "科隆",
+    "city_zh": "科隆",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1977-78",
+    "season": "1977/78",
+    "winner_en": "1. FC Köln",
+    "winner_zh": "科隆",
+    "city_zh": "科隆",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1978-79",
+    "season": "1978/79",
+    "winner_en": "Fortuna Düsseldorf",
+    "winner_zh": "杜塞尔多夫",
+    "city_zh": "杜塞尔多夫",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1979-80",
+    "season": "1979/80",
+    "winner_en": "Fortuna Düsseldorf",
+    "winner_zh": "杜塞尔多夫",
+    "city_zh": "杜塞尔多夫",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1980-81",
+    "season": "1980/81",
+    "winner_en": "Eintracht Frankfurt",
+    "winner_zh": "法兰克福",
+    "city_zh": "法兰克福",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1981-82",
+    "season": "1981/82",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 6,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1982-83",
+    "season": "1982/83",
+    "winner_en": "1. FC Köln",
+    "winner_zh": "科隆",
+    "city_zh": "科隆",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1983-84",
+    "season": "1983/84",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 7,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1984-85",
+    "season": "1984/85",
+    "winner_en": "Bayer 05 Uerdingen",
+    "winner_zh": "乌丁根",
+    "city_zh": "乌丁根",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1985-86",
+    "season": "1985/86",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 8,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1986-87",
+    "season": "1986/87",
+    "winner_en": "Hamburger SV",
+    "winner_zh": "汉堡",
+    "city_zh": "汉堡",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1987-88",
+    "season": "1987/88",
+    "winner_en": "Eintracht Frankfurt",
+    "winner_zh": "法兰克福",
+    "city_zh": "法兰克福",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1988-89",
+    "season": "1988/89",
+    "winner_en": "Borussia Dortmund",
+    "winner_zh": "多特蒙德",
+    "city_zh": "多特蒙德",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1989-90",
+    "season": "1989/90",
+    "winner_en": "1. FC Kaiserslautern",
+    "winner_zh": "凯泽斯劳滕",
+    "city_zh": "凯泽斯劳滕",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1990-91",
+    "season": "1990/91",
+    "winner_en": "Werder Bremen",
+    "winner_zh": "云达不来梅",
+    "city_zh": "不来梅",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1991-92",
+    "season": "1991/92",
+    "winner_en": "Hannover 96",
+    "winner_zh": "汉诺威96",
+    "city_zh": "汉诺威",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1992-93",
+    "season": "1992/93",
+    "winner_en": "Bayer 04 Leverkusen",
+    "winner_zh": "勒沃库森",
+    "city_zh": "勒沃库森",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1993-94",
+    "season": "1993/94",
+    "winner_en": "Werder Bremen",
+    "winner_zh": "云达不来梅",
+    "city_zh": "不来梅",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1994-95",
+    "season": "1994/95",
+    "winner_en": "Borussia Mönchengladbach",
+    "winner_zh": "门兴格拉德巴赫",
+    "city_zh": "门兴格拉德巴赫",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1995-96",
+    "season": "1995/96",
+    "winner_en": "1. FC Kaiserslautern",
+    "winner_zh": "凯泽斯劳滕",
+    "city_zh": "凯泽斯劳滕",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1996-97",
+    "season": "1996/97",
+    "winner_en": "VfB Stuttgart",
+    "winner_zh": "斯图加特",
+    "city_zh": "斯图加特",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1997-98",
+    "season": "1997/98",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 9,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1998-99",
+    "season": "1998/99",
+    "winner_en": "Werder Bremen",
+    "winner_zh": "云达不来梅",
+    "city_zh": "不来梅",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-1999-00",
+    "season": "1999/00",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 10,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2000-01",
+    "season": "2000/01",
+    "winner_en": "FC Schalke 04",
+    "winner_zh": "沙尔克04",
+    "city_zh": "盖尔森基兴",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2001-02",
+    "season": "2001/02",
+    "winner_en": "FC Schalke 04",
+    "winner_zh": "沙尔克04",
+    "city_zh": "盖尔森基兴",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2002-03",
+    "season": "2002/03",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 11,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2003-04",
+    "season": "2003/04",
+    "winner_en": "Werder Bremen",
+    "winner_zh": "云达不来梅",
+    "city_zh": "不来梅",
+    "titles": 5,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2004-05",
+    "season": "2004/05",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 12,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2005-06",
+    "season": "2005/06",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 13,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2006-07",
+    "season": "2006/07",
+    "winner_en": "1. FC Nürnberg",
+    "winner_zh": "纽伦堡",
+    "city_zh": "纽伦堡",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2007-08",
+    "season": "2007/08",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 14,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2008-09",
+    "season": "2008/09",
+    "winner_en": "Werder Bremen",
+    "winner_zh": "云达不来梅",
+    "city_zh": "不来梅",
+    "titles": 6,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2009-10",
+    "season": "2009/10",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 15,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2010-11",
+    "season": "2010/11",
+    "winner_en": "FC Schalke 04",
+    "winner_zh": "沙尔克04",
+    "city_zh": "盖尔森基兴",
+    "titles": 5,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2011-12",
+    "season": "2011/12",
+    "winner_en": "Borussia Dortmund",
+    "winner_zh": "多特蒙德",
+    "city_zh": "多特蒙德",
+    "titles": 3,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2012-13",
+    "season": "2012/13",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 16,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2013-14",
+    "season": "2013/14",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 17,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2014-15",
+    "season": "2014/15",
+    "winner_en": "VfL Wolfsburg",
+    "winner_zh": "沃尔夫斯堡",
+    "city_zh": "沃尔夫斯堡",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2015-16",
+    "season": "2015/16",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 18,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2016-17",
+    "season": "2016/17",
+    "winner_en": "Borussia Dortmund",
+    "winner_zh": "多特蒙德",
+    "city_zh": "多特蒙德",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2017-18",
+    "season": "2017/18",
+    "winner_en": "Eintracht Frankfurt",
+    "winner_zh": "法兰克福",
+    "city_zh": "法兰克福",
+    "titles": 5,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2018-19",
+    "season": "2018/19",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 19,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2019-20",
+    "season": "2019/20",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 20,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2020-21",
+    "season": "2020/21",
+    "winner_en": "Borussia Dortmund",
+    "winner_zh": "多特蒙德",
+    "city_zh": "多特蒙德",
+    "titles": 5,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2021-22",
+    "season": "2021/22",
+    "winner_en": "RB Leipzig",
+    "winner_zh": "RB莱比锡",
+    "city_zh": "莱比锡",
+    "titles": 1,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2022-23",
+    "season": "2022/23",
+    "winner_en": "RB Leipzig",
+    "winner_zh": "RB莱比锡",
+    "city_zh": "莱比锡",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2023-24",
+    "season": "2023/24",
+    "winner_en": "Bayer 04 Leverkusen",
+    "winner_zh": "勒沃库森",
+    "city_zh": "勒沃库森",
+    "titles": 2,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2024-25",
+    "season": "2024/25",
+    "winner_en": "VfB Stuttgart",
+    "winner_zh": "斯图加特",
+    "city_zh": "斯图加特",
+    "titles": 4,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "dfb-pokal-winners-2025-26",
+    "season": "2025/26",
+    "winner_en": "FC Bayern München",
+    "winner_zh": "拜仁慕尼黑",
+    "city_zh": "慕尼黑",
+    "titles": 21,
+    "updated_at": "2026-12-05"
+  }
+]

@@ -45,6 +45,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - U17 世界杯球员 `id` 格式：`u17-年份-国家队代码-两位号码`，例如 `u17-2026-alg-01`；教练 `id` 格式：`u17-年份-国家队代码-coach`，例如 `u17-2026-alg-coach`。
 - UNESCO 创意城市 `id` 格式：`类别slug-城市英文slug`；城市 slug 去除重音符、非字母数字统一转连字符，例如 `literature-edinburgh`、`music-ghent`、`crafts-folk-art-santa-fe`。
 - 苏联最大城市 `id` 格式：`soviet-largest-cities-当时城市英文slug`，例如 `soviet-largest-cities-moscow`、`soviet-largest-cities-leningrad`。
+- 德国杯历届冠军 `id` 格式：`dfb-pokal-winners-赛季slug`，单年赛季 `1935`→`dfb-pokal-winners-1935`，赛季制 `1952/53`→`dfb-pokal-winners-1952-53`（斜杠转连字符）。
 - 日期字段使用 `YYYY-MM-DD`；日期时间使用 ISO 8601 并带时区偏移，例如 `2026-11-25T19:30:00+08:00`。
 - 暂缺的字段统一填 `null`，不要留空字符串或自行编造。
 
@@ -320,3 +321,25 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - `data/schemas/` 下有三个对应 Schema：`u17-world-cup-2026-player.schema.json`、`u17-world-cup-2026-coach.schema.json`、`u17-world-cup-2026-meta.schema.json`；注册表 `schema_path` 指向球员 Schema。
 - `data/raw/self-collected/u17-world-cup-2026-squads/` 保存按工作表拆分的原始 TSV：`2026-12-03-players.tsv`、`2026-12-03-coaches.tsv`、`2026-12-03-meta.tsv`，字段与值均原样保留（含 `DD/MM/YYYY` 出生日期与带千分位写法的说明文本）。
 - 源工作簿 `FIFA U-17 World Cup Qatar 2026 Squad Data.xlsx` 含 Players / Coaches / Meta 三个工作表；48 队每队恰好 21 人，共 1008 人，数据与 Meta 计数一致。
+
+## 十、dfb-pokal-winner（德国杯历届冠军）
+
+记录德国杯（男足）历届冠军，从 1935 年首届 Tschammer-Pokal 到 2025/26 赛季 DFB-Pokal，共 83 个冠军赛季。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `dfb-pokal-winners-赛季slug`，全局唯一 |
+| season | string | 是 | 赛季标签；1935–1943 为单年，1952/53 起为 `YYYY/YY` |
+| winner_en | string | 是 | 冠军球队英文名，官方通行拼写 |
+| winner_zh | string | 是 | 冠军球队中文译名 |
+| city_zh | string | 是 | 冠军球队所在城市中文名 |
+| titles | integer | 是 | 该球队截至本赛季的累计夺冠次数 |
+| updated_at | string | 是 | 最后核对日期 |
+
+存储与口径约定：
+
+- 赛事沿革：1935–1943 称 Tschammer-Pokal，二战停办 1944–1951 无冠军，1952/53 起以 DFB-Pokal 复办；1935–1943 用单年标签，1952/53 起用赛季制标签，二者共同构成本表的 `season` 取值格式。
+- **去除括号**：原清单中球队名后的夺冠次数括号（如 `纽伦堡 (2)`）、`莱比锡VfB(现莱比锡火车头)` 说明及 `Borussia M.Gladbach[2]` 参考标记均已从名称字段删除；夺冠次数不丢失，改存独立的 `titles` 字段（截至该赛季的累计值，经逐队重算）。
+- 名称规范化：`Borussia M.Gladbach` 统一为 `Borussia Mönchengladbach`；三届勒沃库森冠军统一为 `Bayer 04 Leverkusen`；云达不莱梅统一为 `Werder Bremen`。
+- 纠错与补全：原清单 `2010/12 多特蒙德` 应为 `2011/12`，已修正；补齐原清单缺失的 `1955/56 卡尔斯鲁厄` 及 `2021/22`–`2025/26` 近期赛果（RB 莱比锡、RB 莱比锡、勒沃库森、斯图加特、拜仁），近期冠军据 DFB 官网核对。
+- 冠军统计：共 26 支球队夺冠，拜仁慕尼黑 21 次居首，其后云达不莱梅 6 次，沙尔克04、多特蒙德、法兰克福各 5 次。
