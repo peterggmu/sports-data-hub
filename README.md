@@ -35,14 +35,14 @@
 <table align="center">
   <tr align="center">
     <td><strong>09</strong><br><sub>数据集 / Datasets</sub></td>
-    <td><strong>2,047</strong><br><sub>记录 / Records</sub></td>
+    <td><strong>2,049</strong><br><sub>记录 / Records</sub></td>
     <td><strong>03</strong><br><sub>领域 / Domains</sub></td>
     <td><strong>CC BY 4.0</strong><br><sub>许可 · 1 项 CC0</sub></td>
   </tr>
 </table>
 
 > [!NOTE]
-> **数字是静态快照。** `09 / 2,047 / 03` 取自 2026.12 的 [`data/registry.json`](data/registry.json)；注册表更新后以文件为准，README 需同步修订。
+> **数字是静态快照。** `09 / 2,049 / 03` 取自 2026.12 的 [`data/registry.json`](data/registry.json)；注册表更新后以文件为准，README 需同步修订。
 
 <br>
 
@@ -69,10 +69,10 @@
 
 | 领域 / Domain | 数据集 / Datasets | 记录 / Records | 占比 / Share | 分布 / Distribution |
 | --- | ---: | ---: | ---: | --- |
-| 🏅 体育 / Sports | 7 | 1,631 | 79.7% | `████████████████░░░░` |
+| 🏅 体育 / Sports | 7 | 1,633 | 79.8% | `████████████████░░░░` |
 | 🎭 文化 / Culture | 1 | 406 | 19.8% | `████░░░░░░░░░░░░░░` |
 | 👥 社会 / Society | 1 | 10 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
-| **合计 / Total** | **9** | **2,047** | **100%** | |
+| **合计 / Total** | **9** | **2,049** | **100%** | |
 
 <sub>占比按记录数计算，每格约 5% · 数据快照 2026.12 · 以 data/registry.json 为准 / Share by record count; 2026.12 snapshot.</sub>
 
@@ -98,8 +98,8 @@
 | 06 | unesco-creative-cities | 联合国教科文组织创意城市 | 🎭 文化 | 406 | **CC0 1.0** |
 | 07 | soviet-largest-cities | 苏联最大城市 | 👥 社会 | 10 | CC BY 4.0 |
 | 08 | dfb-pokal-winners | 德国杯历届冠军 | 🏅 体育 | 83 | CC BY 4.0 |
-| 09 | winter-olympics-editions | 冬季奥林匹克运动会历届 | 🏅 体育 | 27 | CC BY 4.0 |
-| | **合计 / Total** | **9 个数据集** | | **2,047** | 8 × CC BY · 1 × CC0 |
+| 09 | winter-olympics-editions | 冬季奥林匹克运动会历届 | 🏅 体育 | 29 | CC BY 4.0 |
+| | **合计 / Total** | **9 个数据集** | | **2,049** | 8 × CC BY · 1 × CC0 |
 
 <sub>目录名即数据集 slug；字段名与 ID 规则见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。逐集许可同时写在 [`data/registry.json`](data/registry.json) 的 `license` 字段 / The directory name is the dataset slug; per-dataset license is also recorded in the registry.</sub>
 

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/winter-olympics-edition.schema.json",
   "title": "WinterOlympicsEdition",
-  "description": "一条记录代表一届冬季奥林匹克运动会（含因二战取消的 1940、1944），含主办地、宣布开幕者、赛期与参赛规模、项目设置。",
+  "description": "一条记录代表一届冬季奥林匹克运动会（含因二战取消的 1940、1944，以及已确定主办地但尚未举办的 2030、2034），含主办地、宣布开幕者、赛期与参赛规模、项目设置。",
   "type": "object",
   "required": [
     "id",
@@ -26,7 +26,7 @@
         "null"
       ],
       "minimum": 1,
-      "maximum": 25,
+      "maximum": 27,
       "description": "国际奥委会正式届次；取消的届次为 null。"
     },
     "year": {

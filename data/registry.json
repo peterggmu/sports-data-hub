@@ -186,7 +186,7 @@
       "domain_zh": "体育",
       "name_zh": "冬季奥林匹克运动会历届",
       "status": "active",
-      "record_count": 27,
+      "record_count": 29,
       "normalized_dir": "data/normalized/winter-olympics-editions",
       "index_path": "data/normalized/winter-olympics-editions/index.csv",
       "schema_path": "data/schemas/winter-olympics-edition.schema.json",
