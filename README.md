@@ -160,11 +160,11 @@
 
 | 数据集 / Dataset | 来源类型 | 需要留意 / Note |
 | --- | --- | --- |
-| olympic-host-elections | 中文公开资料整理 | 投票摘要为**表述性文字、按原文逐字保留**；具体上游出处未记录，引用请回溯 |
+| olympic-host-elections | 公开资料整理 | 投票摘要为**表述性文字、按原文逐字保留**；具体上游出处未记录，引用请回溯 |
 | world-cup-bid-votes / womens-world-cup-bid-votes | FIFA 官方投票口径 | 仅公开投票事实；非商业参考，不暗示 FIFA 背书 |
-| womens-world-cup-bid-venues | 用户提供的清单 | **赛场评分未附发布方与口径**，出处待补；若为第三方评分，商用前需授权 |
-| u17-world-cup-2026-squads | FIFA 官方名单 PDF v1 | 含球员姓名、出生日期等**个人数据**；仅事实性非商业参考，未用其标志与图片 |
-| unesco-creative-cities | UNESCO 公开成员名单 | 仅事实字段 + 自有中文译名与 Schema，未复制官方描述文本 |
+| womens-world-cup-bid-venues | 公开资料整理 | **赛场评分未附发布方与口径**，出处待补；若为第三方评分，商用前需授权 |
+| u17-world-cup-2026-squads | FIFA 官方名单 | 含球员姓名、出生日期等**个人数据**；仅事实性非商业参考，未用其标志与图片 |
+| unesco-creative-cities | UNESCO 公开名单 | 仅事实字段 + 自有中文译名与 Schema，未复制官方描述文本 |
 | soviet-largest-cities | 1989 年苏联人口普查 | 普查事实，变化率经重算核对 |
 
 完整来源与风险标注写在 [`data/registry.json`](data/registry.json) 每个数据集的 `source` 字段。
