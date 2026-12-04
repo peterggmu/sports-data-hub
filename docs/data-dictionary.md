@@ -47,6 +47,7 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - 苏联最大城市 `id` 格式：`soviet-largest-cities-当时城市英文slug`，例如 `soviet-largest-cities-moscow`、`soviet-largest-cities-leningrad`。
 - 德国杯历届冠军 `id` 格式：`dfb-pokal-winners-赛季slug`，单年赛季 `1935`→`dfb-pokal-winners-1935`，赛季制 `1952/53`→`dfb-pokal-winners-1952-53`（斜杠转连字符）。
 - 冬季奥运会历届 `id` 格式：`winter-olympics-年份`，例如 `winter-olympics-1924`、`winter-olympics-2026`；因二战取消的 1940、1944 以原定年份入表，`edition` 为 `null`、`held` 为 `false`。
+- 英格兰联赛杯决赛 `id` 格式：`efl-cup-决赛年份`，例如 `efl-cup-1961`、`efl-cup-2026`；赛季比自然年早一年标注（如 `1960/61`）。
 - 日期字段使用 `YYYY-MM-DD`；日期时间使用 ISO 8601 并带时区偏移，例如 `2026-11-25T19:30:00+08:00`。
 - 暂缺的字段统一填 `null`，不要留空字符串或自行编造。
 
@@ -378,3 +379,30 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - **数据口径提示**：历届参赛规模与项目数存在 IOC 与维基百科、Olympedia 等来源的轻微出入，本表统一采用国际奥委会口径；不同来源的运动员计数可能因「报名数 / 实际入场数」等差异而不同。
 - 1924 年夏蒙尼原为「国际冬季运动周」，1926 年被国际奥委会追认为第一届冬奥会；自 1994 年起冬奥会与夏奥会错开两年交替举办。
 - **未来届次**：2030（法国阿尔卑斯，第 26 届）与 2034（美国盐湖城，第 27 届）已于 2024-07-24 第 142 次国际奥委会全会确定主办地，但尚未举办，`held` 为 `false`，参赛规模、项目数与赛期字段留 `null`，计划赛期写入 `notes_zh`（未确认前不进结构化的 `start_date`/`end_date`）。
+
+## 十二、efl-cup-final（英格兰联赛杯决赛）
+
+记录英格兰足球联赛杯（EFL Cup，曾冠名 Carabao Cup 等）历届决赛，从 1961 年首届到 2026 年，共 66 届决赛。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `efl-cup-决赛年份`，全局唯一 |
+| season | string | 是 | 赛季，如 `1960/61`；比决赛自然年早一年 |
+| final_year | integer | 是 | 决赛举行的自然年 |
+| winner_en / winner_zh | string | 是 | 冠军球队英文名 / 中文译名 |
+| winner_city_zh | string \| null | 否 | 冠军球队所在城市中文名（沿用用户「城市」列） |
+| runner_up_en / runner_up_zh | string | 是 | 亚军球队英文名 / 中文译名 |
+| score | string | 是 | 决胜场常规比分 |
+| aggregate | string \| null | 否 | 两回合制决赛总比分；非两回合为 `null` |
+| decided_by | string | 是 | 枚举：`two_legs` / `single` / `extra_time` / `penalties` / `replay` |
+| score_detail_zh | string \| null | 否 | 两回合、重赛、点球轮次等补充说明 |
+| venue_en | string | 是 | 决赛球场；两回合为两地，1996–2000 温布利改建期间在千禧球场（Cardiff） |
+| attendance | integer \| null | 否 | 上座人数；两回合制为 `null` |
+| updated_at | string | 是 | 最后核对日期 |
+
+存储与口径约定：
+
+- **赛制沿革**：1961–1966 决赛为两回合制（主客场各一场，以总比分定冠军），`decided_by=two_legs`、`aggregate` 记总比分、`attendance` 留 `null`；1967 年起改为单场决赛。1997 年前若战平安排重赛（`decided_by=replay`，如 1977 阿斯顿维拉经两次重赛 3–2 加时胜埃弗顿），1997 年后改以加时/点球（`extra_time`/`penalties`）决胜。
+- **球场**：1967–2000 及 2008 至今在温布利；2001–2007 因温布利改建在卡迪夫千禧球场（Millennium Stadium）。
+- **补全与核对**：用户原表「Season」列全部留空，已按 `决赛年-1/决赛年后两位` 补全；1961–1966 的「Score」留空，已按两回合总比分补齐（如 1961 维拉 3–2 罗瑟汉姆）；补齐 2022–2026 五届（2022 利物浦点球 11–10 切尔西、2023 曼联 2–0 纽卡、2024 利物浦 1–0 切尔西、2025 纽卡 2–1 利物浦、2026 曼城 2–0 阿森纳）及其上座；2021 决赛上座 7,773 为新冠疫情限流所致，非数据缺失。
+- **冠军统计**：截至 2026 利物浦 10 次居首，曼城 9 次，曼联 6 次，阿斯顿维拉、切尔西各 5 次。

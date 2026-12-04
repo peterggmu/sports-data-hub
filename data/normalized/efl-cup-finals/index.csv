@@ -1,0 +1,67 @@
+id,赛季,决赛年份,冠军(英文),冠军(中文),冠军城市(中文),亚军(英文),亚军(中文),比分,总比分,决胜方式,比分说明,球场,上座人数,更新日期
+efl-cup-1961,1960/61,1961,Aston Villa,阿斯顿维拉,伯明翰,Rotherham United,罗瑟汉姆,3–2,3–2,two_legs,两回合制，总比分 3–2（首回合 Millmoor 0–2、次回合 Villa Park 3–0）,Millmoor / Villa Park,,2026-12-05
+efl-cup-1962,1961/62,1962,Norwich City,诺维奇,诺维奇,Rochdale,罗奇代尔,4–0,4–0,two_legs,两回合制，总比分 4–0,Spotland / Carrow Road,,2026-12-05
+efl-cup-1963,1962/63,1963,Birmingham City,伯明翰,伯明翰,Aston Villa,阿斯顿维拉,3–1,3–1,two_legs,两回合制，总比分 3–1,St Andrew's / Villa Park,,2026-12-05
+efl-cup-1964,1963/64,1964,Leicester City,莱斯特城,莱斯特,Stoke City,斯托克城,4–3,4–3,two_legs,两回合制，总比分 4–3,Victoria Ground / Filbert Street,,2026-12-05
+efl-cup-1965,1964/65,1965,Chelsea,切尔西,伦敦,Leicester City,莱斯特城,3–2,3–2,two_legs,两回合制，总比分 3–2,Stamford Bridge / Filbert Street,,2026-12-05
+efl-cup-1966,1965/66,1966,West Bromwich Albion,西布罗姆维奇,西布罗姆维奇,West Ham United,西汉姆联,5–3,5–3,two_legs,两回合制，总比分 5–3,Boleyn Ground / The Hawthorns,,2026-12-05
+efl-cup-1967,1966/67,1967,Queens Park Rangers,女王公园巡游者,伦敦,West Bromwich Albion,西布罗姆维奇,3–2,,single,,Wembley Stadium,97952,2026-12-05
+efl-cup-1968,1967/68,1968,Leeds United,利兹联,利兹,Arsenal,阿森纳,1–0,,single,,Wembley Stadium,97887,2026-12-05
+efl-cup-1969,1968/69,1969,Swindon Town,斯温登,斯温登,Arsenal,阿森纳,3–1,,single,,Wembley Stadium,98189,2026-12-05
+efl-cup-1970,1969/70,1970,Manchester City,曼彻斯特城,曼彻斯特,West Bromwich Albion,西布罗姆维奇,2–1,,extra_time,加时赛 2–1,Wembley Stadium,97963,2026-12-05
+efl-cup-1971,1970/71,1971,Tottenham Hotspur,托特纳姆热刺,伦敦,Aston Villa,阿斯顿维拉,2–0,,single,,Wembley Stadium,100000,2026-12-05
+efl-cup-1972,1971/72,1972,Stoke City,斯托克城,斯托克城,Chelsea,切尔西,2–1,,single,,Wembley Stadium,97852,2026-12-05
+efl-cup-1973,1972/73,1973,Tottenham Hotspur,托特纳姆热刺,伦敦,Norwich City,诺维奇,1–0,,single,,Wembley Stadium,100000,2026-12-05
+efl-cup-1974,1973/74,1974,Wolverhampton Wanderers,伍尔弗汉普顿流浪者,伍尔夫汉普顿,Manchester City,曼彻斯特城,2–1,,single,,Wembley Stadium,97886,2026-12-05
+efl-cup-1975,1974/75,1975,Aston Villa,阿斯顿维拉,伯明翰,Norwich City,诺维奇,1–0,,single,,Wembley Stadium,95946,2026-12-05
+efl-cup-1976,1975/76,1976,Manchester City,曼彻斯特城,曼彻斯特,Newcastle United,纽卡斯尔联,2–1,,single,,Wembley Stadium,100000,2026-12-05
+efl-cup-1977,1976/77,1977,Aston Villa,阿斯顿维拉,伯明翰,Everton,埃弗顿,3–2,,replay,首回合 0–0、第一次重赛 1–1、第二次重赛 3–2（加时）,Wembley Stadium / Hillsborough,100000,2026-12-05
+efl-cup-1978,1977/78,1978,Nottingham Forest,诺丁汉森林,诺丁汉,Liverpool,利物浦,1–0,,replay,首回合 0–0、重赛 1–0,Wembley Stadium / City Ground,100000,2026-12-05
+efl-cup-1979,1978/79,1979,Nottingham Forest,诺丁汉森林,诺丁汉,Southampton,南安普顿,3–2,,single,,Wembley Stadium,96952,2026-12-05
+efl-cup-1980,1979/80,1980,Wolverhampton Wanderers,伍尔弗汉普顿流浪者,伍尔夫汉普顿,Nottingham Forest,诺丁汉森林,1–0,,single,,Wembley Stadium,96527,2026-12-05
+efl-cup-1981,1980/81,1981,Liverpool,利物浦,利物浦,West Ham United,西汉姆联,2–1,,replay,首回合 1–1、重赛 2–1,Wembley Stadium,100000,2026-12-05
+efl-cup-1982,1981/82,1982,Liverpool,利物浦,利物浦,Tottenham Hotspur,托特纳姆热刺,3–1,,extra_time,加时赛 3–1,Wembley Stadium,100000,2026-12-05
+efl-cup-1983,1982/83,1983,Liverpool,利物浦,利物浦,Manchester United,曼彻斯特联,2–1,,extra_time,加时赛 2–1,Wembley Stadium,99304,2026-12-05
+efl-cup-1984,1983/84,1984,Liverpool,利物浦,利物浦,Everton,埃弗顿,1–0,,replay,首回合 0–0、重赛 1–0,Wembley Stadium / Maine Road,100000,2026-12-05
+efl-cup-1985,1984/85,1985,Norwich City,诺维奇,诺维奇,Sunderland,桑德兰,1–0,,single,,Wembley Stadium,100000,2026-12-05
+efl-cup-1986,1985/86,1986,Oxford United,牛津联,牛津,Queens Park Rangers,女王公园巡游者,3–0,,single,,Wembley Stadium,90396,2026-12-05
+efl-cup-1987,1986/87,1987,Arsenal,阿森纳,伦敦,Liverpool,利物浦,2–1,,single,,Wembley Stadium,96000,2026-12-05
+efl-cup-1988,1987/88,1988,Luton Town,卢顿,卢顿,Arsenal,阿森纳,3–2,,single,,Wembley Stadium,95732,2026-12-05
+efl-cup-1989,1988/89,1989,Nottingham Forest,诺丁汉森林,诺丁汉,Luton Town,卢顿,3–1,,single,,Wembley Stadium,76130,2026-12-05
+efl-cup-1990,1989/90,1990,Nottingham Forest,诺丁汉森林,诺丁汉,Oldham Athletic,奥尔德姆,1–0,,single,,Wembley Stadium,74343,2026-12-05
+efl-cup-1991,1990/91,1991,Sheffield Wednesday,谢菲尔德星期三,谢菲尔德,Manchester United,曼彻斯特联,1–0,,single,,Wembley Stadium,77612,2026-12-05
+efl-cup-1992,1991/92,1992,Manchester United,曼彻斯特联,曼彻斯特,Nottingham Forest,诺丁汉森林,1–0,,single,,Wembley Stadium,76810,2026-12-05
+efl-cup-1993,1992/93,1993,Arsenal,阿森纳,伦敦,Sheffield Wednesday,谢菲尔德星期三,2–1,,single,,Wembley Stadium,74007,2026-12-05
+efl-cup-1994,1993/94,1994,Aston Villa,阿斯顿维拉,伯明翰,Manchester United,曼彻斯特联,3–1,,single,,Wembley Stadium,77231,2026-12-05
+efl-cup-1995,1994/95,1995,Liverpool,利物浦,利物浦,Bolton Wanderers,博尔顿流浪者,2–1,,single,,Wembley Stadium,75595,2026-12-05
+efl-cup-1996,1995/96,1996,Aston Villa,阿斯顿维拉,伯明翰,Leeds United,利兹联,3–0,,single,,Wembley Stadium,77065,2026-12-05
+efl-cup-1997,1996/97,1997,Leicester City,莱斯特城,莱斯特,Middlesbrough,米德尔斯堡,1–0,,replay,首回合 1–1、重赛 1–0（加时）,Wembley Stadium / Hillsborough,76757,2026-12-05
+efl-cup-1998,1997/98,1998,Chelsea,切尔西,伦敦,Middlesbrough,米德尔斯堡,2–0,,extra_time,加时赛 2–0,Wembley Stadium,77698,2026-12-05
+efl-cup-1999,1998/99,1999,Tottenham Hotspur,托特纳姆热刺,伦敦,Leicester City,莱斯特城,1–0,,single,,Wembley Stadium,77892,2026-12-05
+efl-cup-2000,1999/00,2000,Leicester City,莱斯特城,莱斯特,Tranmere Rovers,特兰米尔流浪者,2–1,,single,,Wembley Stadium,74313,2026-12-05
+efl-cup-2001,2000/01,2001,Liverpool,利物浦,利物浦,Birmingham City,伯明翰,1–1,,penalties,90 分钟 1–1，点球 5–4,Millennium Stadium,73500,2026-12-05
+efl-cup-2002,2001/02,2002,Blackburn Rovers,布莱克本流浪者,布莱克本,Tottenham Hotspur,托特纳姆热刺,2–1,,single,,Millennium Stadium,72500,2026-12-05
+efl-cup-2003,2002/03,2003,Liverpool,利物浦,利物浦,Manchester United,曼彻斯特联,2–0,,single,,Millennium Stadium,74500,2026-12-05
+efl-cup-2004,2003/04,2004,Middlesbrough,米德尔斯堡,米德尔斯堡,Bolton Wanderers,博尔顿流浪者,2–1,,single,,Millennium Stadium,72634,2026-12-05
+efl-cup-2005,2004/05,2005,Chelsea,切尔西,伦敦,Liverpool,利物浦,3–2,,extra_time,加时赛 3–2,Millennium Stadium,71622,2026-12-05
+efl-cup-2006,2005/06,2006,Manchester United,曼彻斯特联,曼彻斯特,Wigan Athletic,维冈竞技,4–0,,single,,Millennium Stadium,66866,2026-12-05
+efl-cup-2007,2006/07,2007,Chelsea,切尔西,伦敦,Arsenal,阿森纳,2–1,,single,,Millennium Stadium,70073,2026-12-05
+efl-cup-2008,2007/08,2008,Tottenham Hotspur,托特纳姆热刺,伦敦,Chelsea,切尔西,2–1,,extra_time,加时赛 2–1,Wembley Stadium,87660,2026-12-05
+efl-cup-2009,2008/09,2009,Manchester United,曼彻斯特联,曼彻斯特,Tottenham Hotspur,托特纳姆热刺,0–0,,penalties,0–0，点球 4–1,Wembley Stadium,88217,2026-12-05
+efl-cup-2010,2009/10,2010,Manchester United,曼彻斯特联,曼彻斯特,Aston Villa,阿斯顿维拉,2–1,,single,,Wembley Stadium,88596,2026-12-05
+efl-cup-2011,2010/11,2011,Birmingham City,伯明翰,伯明翰,Arsenal,阿森纳,2–1,,single,,Wembley Stadium,88851,2026-12-05
+efl-cup-2012,2011/12,2012,Liverpool,利物浦,利物浦,Cardiff City,卡迪夫城,2–2,,penalties,2–2，点球 3–2,Wembley Stadium,89041,2026-12-05
+efl-cup-2013,2012/13,2013,Swansea City,斯旺西,斯旺西,Bradford City,布拉德福德城,5–0,,single,,Wembley Stadium,82597,2026-12-05
+efl-cup-2014,2013/14,2014,Manchester City,曼彻斯特城,曼彻斯特,Sunderland,桑德兰,3–1,,single,,Wembley Stadium,84697,2026-12-05
+efl-cup-2015,2014/15,2015,Chelsea,切尔西,伦敦,Tottenham Hotspur,托特纳姆热刺,2–0,,single,,Wembley Stadium,89294,2026-12-05
+efl-cup-2016,2015/16,2016,Manchester City,曼彻斯特城,曼彻斯特,Liverpool,利物浦,1–1,,penalties,1–1，点球 3–1,Wembley Stadium,86206,2026-12-05
+efl-cup-2017,2016/17,2017,Manchester United,曼彻斯特联,曼彻斯特,Southampton,南安普顿,3–2,,single,,Wembley Stadium,85264,2026-12-05
+efl-cup-2018,2017/18,2018,Manchester City,曼彻斯特城,曼彻斯特,Arsenal,阿森纳,3–0,,single,,Wembley Stadium,85671,2026-12-05
+efl-cup-2019,2018/19,2019,Manchester City,曼彻斯特城,曼彻斯特,Chelsea,切尔西,0–0,,penalties,0–0，点球 4–3,Wembley Stadium,81775,2026-12-05
+efl-cup-2020,2019/20,2020,Manchester City,曼彻斯特城,曼彻斯特,Aston Villa,阿斯顿维拉,2–1,,single,,Wembley Stadium,82145,2026-12-05
+efl-cup-2021,2020/21,2021,Manchester City,曼彻斯特城,曼彻斯特,Tottenham Hotspur,托特纳姆热刺,1–0,,single,疫情限制入场,Wembley Stadium,7773,2026-12-05
+efl-cup-2022,2021/22,2022,Liverpool,利物浦,利物浦,Chelsea,切尔西,0–0,,penalties,0–0，点球 11–10（创纪录）,Wembley Stadium,85512,2026-12-05
+efl-cup-2023,2022/23,2023,Manchester United,曼彻斯特联,曼彻斯特,Newcastle United,纽卡斯尔联,2–0,,single,,Wembley Stadium,87306,2026-12-05
+efl-cup-2024,2023/24,2024,Liverpool,利物浦,利物浦,Chelsea,切尔西,1–0,,single,,Wembley Stadium,88868,2026-12-05
+efl-cup-2025,2024/25,2025,Newcastle United,纽卡斯尔联,纽卡斯尔,Liverpool,利物浦,2–1,,single,纽卡斯尔联队史首座联赛杯,Wembley Stadium,88513,2026-12-05
+efl-cup-2026,2025/26,2026,Manchester City,曼彻斯特城,曼彻斯特,Arsenal,阿森纳,2–0,,single,2026 年 3 月 23 日举行,Wembley Stadium,88486,2026-12-05

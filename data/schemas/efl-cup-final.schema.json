@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/efl-cup-final.schema.json",
+  "title": "EflCupFinal",
+  "description": "一条记录代表英格兰足球联赛杯（EFL Cup / 联赛杯）一届决赛。",
+  "type": "object",
+  "required": [
+    "id",
+    "season",
+    "final_year",
+    "winner_en",
+    "winner_zh",
+    "runner_up_en",
+    "score",
+    "decided_by",
+    "venue_en",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^efl-cup-[0-9]{4}$",
+      "description": "稳定标识：efl-cup-决赛年份。"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^[0-9]{4}/[0-9]{2}$",
+      "description": "赛季，如 1960/61。"
+    },
+    "final_year": {
+      "type": "integer",
+      "description": "决赛举行的自然年。"
+    },
+    "winner_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "winner_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "winner_city_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "冠军球队所在城市中文名。"
+    },
+    "runner_up_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runner_up_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "score": {
+      "type": "string",
+      "minLength": 1,
+      "description": "决胜场比分（含加时/点球标注前的常规比分）。"
+    },
+    "aggregate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "两回合制决赛的总比分；非两回合为 null。"
+    },
+    "decided_by": {
+      "type": "string",
+      "enum": [
+        "two_legs",
+        "single",
+        "extra_time",
+        "penalties",
+        "replay"
+      ],
+      "description": "决胜方式。"
+    },
+    "score_detail_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "比分补充说明（两回合、重赛、点球等）。"
+    },
+    "venue_en": {
+      "type": "string",
+      "minLength": 1,
+      "description": "决赛球场；两回合为两地。"
+    },
+    "attendance": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "上座人数；两回合制为 null。"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

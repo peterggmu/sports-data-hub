@@ -5,7 +5,7 @@
   "default_branch": "main",
   "source_type": "self-collected",
   "updated_at": "2026-12-05",
-  "dataset_count": 9,
+  "dataset_count": 10,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -199,6 +199,27 @@
         "origin": "历届冬季奥林匹克运动会公开事实（1924–2026，含取消的 1940、1944），参赛规模与项目数按国际奥委会口径整理，2026 米兰-科尔蒂纳赛果据 olympics.com / DFB 等公开资料核对",
         "note": "仅主办地、赛期、参赛国家及地区数、运动员数、项目设置等事实字段 + 本仓库中文译名与 Schema；运动员与 NOC 计数各来源略有出入，本表统一采用 IOC 口径并在数据字典说明。非商业参考，不暗示 IOC 背书。",
         "risk": "官方口径 / 非背书"
+      }
+    },
+    {
+      "id": "efl-cup-finals",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "英格兰联赛杯决赛",
+      "status": "active",
+      "record_count": 66,
+      "normalized_dir": "data/normalized/efl-cup-finals",
+      "index_path": "data/normalized/efl-cup-finals/index.csv",
+      "schema_path": "data/schemas/efl-cup-final.schema.json",
+      "raw_dir": "data/raw/self-collected/efl-cup-finals",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-05",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "英格兰足球联赛杯（EFL Cup）历届决赛公开事实（1961–2026 共 66 届），冠军、比分、球场、上座据 EFL 公开赛果核对，1961–66 为两回合制总比分，2022–26 上座与 2026 赛果据公开资料补全",
+        "note": "仅球队、比分、球场、上座等事实字段 + 本仓库中文译名与 Schema；两回合制决赛上座留 null。非商业参考，不暗示 EFL 背书。",
+        "risk": "事实 + 自有整理"
       }
     }
   ],
