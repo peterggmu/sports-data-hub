@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/fifa-club-world-cup-final.schema.json",
+  "title": "FifaClubWorldCupFinal",
+  "description": "一条记录代表国际足联俱乐部世界杯（FIFA Club World Cup）一届已举办的决赛。2001–2004、2024 未举办，不在正式记录内（见数据字典）。",
+  "type": "object",
+  "required": [
+    "id",
+    "year",
+    "host_zh",
+    "winner_zh",
+    "winner_en",
+    "runner_up_zh",
+    "runner_up_en",
+    "score",
+    "decided_by",
+    "winner_city_zh",
+    "winner_country_zh",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^fifa-cwc-[0-9]{4}$",
+      "description": "稳定标识：fifa-cwc-年份。"
+    },
+    "year": {
+      "type": "integer",
+      "description": "赛事年份。"
+    },
+    "host_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "主办国中文名。"
+    },
+    "winner_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "冠军球队中文名。"
+    },
+    "winner_en": {
+      "type": "string",
+      "minLength": 1,
+      "description": "冠军球队英文名。"
+    },
+    "runner_up_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "亚军球队中文名。"
+    },
+    "runner_up_en": {
+      "type": "string",
+      "minLength": 1,
+      "description": "亚军球队英文名。"
+    },
+    "score": {
+      "type": "string",
+      "minLength": 1,
+      "description": "决赛比分，含加时/点球自解释标注。"
+    },
+    "decided_by": {
+      "type": "string",
+      "enum": [
+        "single",
+        "extra_time",
+        "penalties"
+      ],
+      "description": "决胜方式。"
+    },
+    "winner_city_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "冠军球队所在城市中文名。"
+    },
+    "winner_country_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "冠军球队所属国家中文名。"
+    },
+    "notes_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "补充说明、订正记录等。"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

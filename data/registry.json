@@ -5,7 +5,7 @@
   "default_branch": "main",
   "source_type": "self-collected",
   "updated_at": "2026-12-05",
-  "dataset_count": 10,
+  "dataset_count": 11,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -219,6 +219,27 @@
         "type": "public-facts",
         "origin": "英格兰足球联赛杯（EFL Cup）历届决赛公开事实（1961–2026 共 66 届），冠军、比分、球场、上座据 EFL 公开赛果核对，1961–66 为两回合制总比分，2022–26 上座与 2026 赛果据公开资料补全",
         "note": "仅球队、比分、球场、上座等事实字段 + 本仓库中文译名与 Schema；两回合制决赛上座留 null。非商业参考，不暗示 EFL 背书。",
+        "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "fifa-club-world-cup-finals",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "国际足联俱乐部世界杯决赛",
+      "status": "active",
+      "record_count": 21,
+      "normalized_dir": "data/normalized/fifa-club-world-cup-finals",
+      "index_path": "data/normalized/fifa-club-world-cup-finals/index.csv",
+      "schema_path": "data/schemas/fifa-club-world-cup-final.schema.json",
+      "raw_dir": "data/raw/self-collected/fifa-club-world-cup-finals",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-05",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "国际足联俱乐部世界杯（FIFA Club World Cup）历届决赛公开事实，1961 首届 2000 起（含 2025 新 32 队赛制），冠军、比分、主办国、冠军城市/国家据 FIFA 及公开赛果核对；2001–2004、2024 未举办",
+        "note": "仅球队、比分、主办地等事实字段 + 本仓库中文译名与 Schema；2001–2004、2024 未举办故不入正式记录，详见数据字典。非商业参考，不暗示 FIFA 背书。",
         "risk": "事实 + 自有整理"
       }
     }

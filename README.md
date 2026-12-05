@@ -34,15 +34,15 @@
 
 <table align="center">
   <tr align="center">
-    <td><strong>10</strong><br><sub>数据集 / Datasets</sub></td>
-    <td><strong>2,115</strong><br><sub>记录 / Records</sub></td>
+    <td><strong>11</strong><br><sub>数据集 / Datasets</sub></td>
+    <td><strong>2,136</strong><br><sub>记录 / Records</sub></td>
     <td><strong>03</strong><br><sub>领域 / Domains</sub></td>
     <td><strong>CC BY 4.0</strong><br><sub>许可 · 1 项 CC0</sub></td>
   </tr>
 </table>
 
 > [!NOTE]
-> **数字是静态快照。** `10 / 2,115 / 03` 取自 2026.12 的 [`data/registry.json`](data/registry.json)；注册表更新后以文件为准，README 需同步修订。
+> **数字是静态快照。** `11 / 2,136 / 03` 取自 2026.12 的 [`data/registry.json`](data/registry.json)；注册表更新后以文件为准，README 需同步修订。
 
 <br>
 
@@ -69,10 +69,10 @@
 
 | 领域 / Domain | 数据集 / Datasets | 记录 / Records | 占比 / Share | 分布 / Distribution |
 | --- | ---: | ---: | ---: | --- |
-| 🏅 体育 / Sports | 8 | 1,699 | 80.3% | `████████████████░░░░` |
-| 🎭 文化 / Culture | 1 | 406 | 19.2% | `████░░░░░░░░░░░░░░` |
+| 🏅 体育 / Sports | 9 | 1,720 | 80.5% | `████████████████░░░░` |
+| 🎭 文化 / Culture | 1 | 406 | 19.0% | `████░░░░░░░░░░░░░░` |
 | 👥 社会 / Society | 1 | 10 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
-| **合计 / Total** | **10** | **2,115** | **100%** | |
+| **合计 / Total** | **11** | **2,136** | **100%** | |
 
 <sub>占比按记录数计算，每格约 5% · 数据快照 2026.12 · 以 data/registry.json 为准 / Share by record count; 2026.12 snapshot.</sub>
 
@@ -100,7 +100,8 @@
 | 08 | dfb-pokal-winners | 德国杯历届冠军 | 🏅 体育 | 83 | CC BY 4.0 |
 | 09 | winter-olympics-editions | 冬季奥林匹克运动会历届 | 🏅 体育 | 29 | CC BY 4.0 |
 | 10 | efl-cup-finals | 英格兰联赛杯决赛 | 🏅 体育 | 66 | CC BY 4.0 |
-| | **合计 / Total** | **10 个数据集** | | **2,115** | 9 × CC BY · 1 × CC0 |
+| 11 | fifa-club-world-cup-finals | 国际足联俱乐部世界杯决赛 | 🏅 体育 | 21 | CC BY 4.0 |
+| | **合计 / Total** | **11 个数据集** | | **2,136** | 10 × CC BY · 1 × CC0 |
 
 <sub>目录名即数据集 slug；字段名与 ID 规则见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。逐集许可同时写在 [`data/registry.json`](data/registry.json) 的 `license` 字段 / The directory name is the dataset slug; per-dataset license is also recorded in the registry.</sub>
 
@@ -139,6 +140,7 @@
 - 德国杯历届冠军总表：[`data/normalized/dfb-pokal-winners/index.csv`](data/normalized/dfb-pokal-winners/index.csv)
 - 冬季奥运会历届总表：[`data/normalized/winter-olympics-editions/index.csv`](data/normalized/winter-olympics-editions/index.csv)
 - 英格兰联赛杯决赛总表：[`data/normalized/efl-cup-finals/index.csv`](data/normalized/efl-cup-finals/index.csv)
+- 国际足联俱乐部世界杯决赛总表：[`data/normalized/fifa-club-world-cup-finals/index.csv`](data/normalized/fifa-club-world-cup-finals/index.csv)
 - Schema 目录：[`data/schemas/`](data/schemas/)
 
 **参与方式 / Get involved**
@@ -152,11 +154,11 @@
 
 ## 08 &nbsp; ⚖️ 许可与引用 / License & Citation
 
-**按数据集分别授权。** 其余 9 个数据集默认 [CC BY 4.0（署名 4.0 国际）](LICENSE)；`unesco-creative-cities` 采用 [CC0 1.0（公共领域奉献）](https://creativecommons.org/publicdomain/zero/1.0/)。逐集许可见第 04 节清单，并与 [`data/registry.json`](data/registry.json) 的 `license` 字段一致。
+**按数据集分别授权。** 其余 10 个数据集默认 [CC BY 4.0（署名 4.0 国际）](LICENSE)；`unesco-creative-cities` 采用 [CC0 1.0（公共领域奉献）](https://creativecommons.org/publicdomain/zero/1.0/)。逐集许可见第 04 节清单，并与 [`data/registry.json`](data/registry.json) 的 `license` 字段一致。
 
 | 范围 / Scope | 许可 / License | 复用要求 / Requirements |
 | --- | --- | --- |
-| 体育与社会主题 9 个数据集 | CC BY 4.0 | 注明来源 `peterggmu/sports-data-hub`、附许可证链接、说明是否修改 |
+| 体育与社会主题 10 个数据集 | CC BY 4.0 | 注明来源 `peterggmu/sports-data-hub`、附许可证链接、说明是否修改 |
 | `unesco-creative-cities` | CC0 1.0 | 无需署名，可自由复制、改编、再发布，无需说明修改 |
 
 **逐集来源 / Per-dataset provenance**
@@ -175,6 +177,7 @@
 | dfb-pokal-winners | DFB 官方及公开赛果整理 | 仅冠军与赛季等事实字段；1944–1951 因二战停办无冠军，近期赛果据 DFB 官网核对 |
 | winter-olympics-editions | 国际奥委会公开资料整理 | 主办地、赛期、参赛规模等事实字段；运动员与 NOC 计数各来源略有出入，统一采用 IOC 口径，1940/1944 因二战取消 |
 | efl-cup-finals | EFL 公开赛果整理 | 仅决赛事实字段（球队、比分、球场、上座）；1961–66 两回合制上座留空，重赛/点球等结果据公开资料核对 |
+| fifa-club-world-cup-finals | FIFA 公开赛果整理 | 仅决赛事实字段（球队、比分、主办地）；2001–2004、2024 未举办不入表，2025 起为 32 队新赛制 |
 
 完整来源与风险标注写在 [`data/registry.json`](data/registry.json) 每个数据集的 `source` 字段。
 
