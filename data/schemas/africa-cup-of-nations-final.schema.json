@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/africa-cup-of-nations-final.schema.json",
+  "title": "AfricaCupOfNationsFinal",
+  "description": "一条记录代表非洲国家杯（Africa Cup of Nations / AFCON）一届决赛。",
+  "type": "object",
+  "required": [
+    "id",
+    "edition",
+    "year",
+    "host_zh",
+    "host_en",
+    "winner_zh",
+    "winner_en",
+    "runner_up_zh",
+    "runner_up_en",
+    "score",
+    "decided_by",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^afcon-[0-9]{4}$",
+      "description": "稳定标识：afcon-官方届年。"
+    },
+    "edition": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 35,
+      "description": "非洲杯届次。"
+    },
+    "year": {
+      "type": "integer",
+      "description": "官方届年（含因疫情顺延的实际举行年份差异，见 notes）。"
+    },
+    "host_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "主办国中文名；联合主办用斜杠分隔。"
+    },
+    "host_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "winner_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "winner_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runner_up_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runner_up_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "score": {
+      "type": "string",
+      "minLength": 1,
+      "description": "决赛比分，含加时/点球/重赛自解释标注。"
+    },
+    "decided_by": {
+      "type": "string",
+      "enum": [
+        "single",
+        "extra_time",
+        "penalties",
+        "replay",
+        "group"
+      ],
+      "description": "决胜方式。"
+    },
+    "notes_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "订正与补充说明。"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

@@ -5,7 +5,7 @@
   "default_branch": "main",
   "source_type": "self-collected",
   "updated_at": "2026-12-05",
-  "dataset_count": 11,
+  "dataset_count": 12,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -240,6 +240,27 @@
         "type": "public-facts",
         "origin": "国际足联俱乐部世界杯（FIFA Club World Cup）历届决赛公开事实，1961 首届 2000 起（含 2025 新 32 队赛制），冠军、比分、主办国、冠军城市/国家据 FIFA 及公开赛果核对；2001–2004、2024 未举办",
         "note": "仅球队、比分、主办地等事实字段 + 本仓库中文译名与 Schema；2001–2004、2024 未举办故不入正式记录，详见数据字典。非商业参考，不暗示 FIFA 背书。",
+        "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "africa-cup-of-nations-finals",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "非洲国家杯决赛",
+      "status": "active",
+      "record_count": 35,
+      "normalized_dir": "data/normalized/africa-cup-of-nations-finals",
+      "index_path": "data/normalized/africa-cup-of-nations-finals/index.csv",
+      "schema_path": "data/schemas/africa-cup-of-nations-final.schema.json",
+      "raw_dir": "data/raw/self-collected/africa-cup-of-nations-finals",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-05",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "非洲国家杯（Africa Cup of Nations）历届决赛公开事实（1957–2025 共 35 届），冠军、亚军、比分、主办国据 CAF 及公开赛果核对；2000、2012 为联合主办",
+        "note": "仅球队、比分、主办国等事实字段 + 本仓库中文译名与 Schema；官方届年与实际举行年份因疫情/改期存在差异（如 2021 届于 2022 年初举行），已在 notes_zh 标注。非商业参考，不暗示 CAF 背书。",
         "risk": "事实 + 自有整理"
       }
     }
