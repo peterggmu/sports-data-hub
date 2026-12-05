@@ -5,7 +5,7 @@
   "default_branch": "main",
   "source_type": "self-collected",
   "updated_at": "2026-12-05",
-  "dataset_count": 12,
+  "dataset_count": 13,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -261,6 +261,27 @@
         "type": "public-facts",
         "origin": "非洲国家杯（Africa Cup of Nations）历届决赛公开事实（1957–2025 共 35 届），冠军、亚军、比分、主办国据 CAF 及公开赛果核对；2000、2012 为联合主办",
         "note": "仅球队、比分、主办国等事实字段 + 本仓库中文译名与 Schema；官方届年与实际举行年份因疫情/改期存在差异（如 2021 届于 2022 年初举行），已在 notes_zh 标注。非商业参考，不暗示 CAF 背书。",
+        "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "yongzhen-reform-exiles",
+      "domain": "culture",
+      "domain_zh": "文化",
+      "name_zh": "永贞革新贬谪人物（二王八司马）",
+      "status": "active",
+      "record_count": 10,
+      "normalized_dir": "data/normalized/yongzhen-reform-exiles",
+      "index_path": "data/normalized/yongzhen-reform-exiles/index.csv",
+      "schema_path": "data/schemas/yongzhen-reform-exile.schema.json",
+      "raw_dir": "data/raw/self-collected/yongzhen-reform-exiles",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-05",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "唐永贞元年（805）永贞革新失败后「二王八司马」贬谪公开史实，贬地、官职据《旧唐书》《新唐书》本传及志核对，今地对应为通行沿革考证",
+        "note": "仅人物、贬地、今地、官职、结局等事实字段 + 本仓库整理；崖州今地有海口琼山（谭其骧、李勃）与三亚崖城（郭沫若）两说，本表采主流琼山说并在 notes_zh 标注争议。非商业参考。",
         "risk": "事实 + 自有整理"
       }
     }

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/yongzhen-reform-exile.schema.json",
+  "title": "YongzhenReformExile",
+  "description": "一条记录代表唐永贞革新失败后被贬的一位核心人物（二王八司马），含唐代贬谪地、今地对应、贬官与结局。",
+  "type": "object",
+  "required": [
+    "id",
+    "person_zh",
+    "person_pinyin",
+    "group",
+    "tang_place",
+    "province_zh",
+    "city_zh",
+    "demoted_title_zh",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^yongzhen-[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "稳定标识：yongzhen-姓名拼音slug（小写、连字符）。"
+    },
+    "person_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "人物中文名。"
+    },
+    "person_pinyin": {
+      "type": "string",
+      "minLength": 1,
+      "description": "姓名拼音。"
+    },
+    "group": {
+      "type": "string",
+      "enum": [
+        "二王",
+        "八司马"
+      ],
+      "description": "所属组别。"
+    },
+    "tang_place": {
+      "type": "string",
+      "minLength": 1,
+      "description": "唐代贬谪地（州名）。"
+    },
+    "province_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "今省级行政区简称。"
+    },
+    "city_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "今对应城市或区县。"
+    },
+    "demoted_title_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "贬谪官职。"
+    },
+    "fate_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "贬后结局。"
+    },
+    "notes_zh": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "补充说明。"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}
