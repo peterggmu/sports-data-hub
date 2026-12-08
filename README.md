@@ -34,15 +34,15 @@
 
 <table align="center">
   <tr align="center">
-    <td><strong>13</strong><br><sub>数据集 / Datasets</sub></td>
-    <td><strong>2,181</strong><br><sub>记录 / Records</sub></td>
+    <td><strong>14</strong><br><sub>数据集 / Datasets</sub></td>
+    <td><strong>2,217</strong><br><sub>记录 / Records</sub></td>
     <td><strong>03</strong><br><sub>领域 / Domains</sub></td>
     <td><strong>CC BY 4.0</strong><br><sub>许可 · 1 项 CC0</sub></td>
   </tr>
 </table>
 
 > [!NOTE]
-> **数字是静态快照。** `13 / 2,181 / 03` 取自 2026.12 的 [`data/registry.json`](data/registry.json)；注册表更新后以文件为准，README 需同步修订。
+> **数字是静态快照。** `14 / 2,217 / 03` 取自 2026.12 的 [`data/registry.json`](data/registry.json)；注册表更新后以文件为准，README 需同步修订。
 
 <br>
 
@@ -69,10 +69,10 @@
 
 | 领域 / Domain | 数据集 / Datasets | 记录 / Records | 占比 / Share | 分布 / Distribution |
 | --- | ---: | ---: | ---: | --- |
-| 🏅 体育 / Sports | 10 | 1,755 | 80.5% | `████████████████░░░░` |
-| 🎭 文化 / Culture | 2 | 416 | 19.1% | `████░░░░░░░░░░░░░░` |
+| 🏅 体育 / Sports | 11 | 1,791 | 80.8% | `████████████████░░░░` |
+| 🎭 文化 / Culture | 2 | 416 | 18.8% | `████░░░░░░░░░░░░░░` |
 | 👥 社会 / Society | 1 | 10 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
-| **合计 / Total** | **13** | **2,181** | **100%** | |
+| **合计 / Total** | **14** | **2,217** | **100%** | |
 
 <sub>占比按记录数计算，每格约 5% · 数据快照 2026.12 · 以 data/registry.json 为准 / Share by record count; 2026.12 snapshot.</sub>
 
@@ -103,7 +103,8 @@
 | 11 | fifa-club-world-cup-finals | 国际足联俱乐部世界杯决赛 | 🏅 体育 | 21 | CC BY 4.0 |
 | 12 | africa-cup-of-nations-finals | 非洲国家杯决赛 | 🏅 体育 | 35 | CC BY 4.0 |
 | 13 | yongzhen-reform-exiles | 永贞革新贬谪人物 | 🎭 文化 | 10 | CC BY 4.0 |
-| | **合计 / Total** | **13 个数据集** | | **2,181** | 12 × CC BY · 1 × CC0 |
+| 14 | cfa-cup-champions | 中国足协杯历届冠军 | 🏅 体育 | 36 | CC BY 4.0 |
+| | **合计 / Total** | **14 个数据集** | | **2,217** | 13 × CC BY · 1 × CC0 |
 
 <sub>目录名即数据集 slug；字段名与 ID 规则见 [`docs/data-dictionary.md`](docs/data-dictionary.md)。逐集许可同时写在 [`data/registry.json`](data/registry.json) 的 `license` 字段 / The directory name is the dataset slug; per-dataset license is also recorded in the registry.</sub>
 
@@ -145,6 +146,7 @@
 - 国际足联俱乐部世界杯决赛总表：[`data/normalized/fifa-club-world-cup-finals/index.csv`](data/normalized/fifa-club-world-cup-finals/index.csv)
 - 非洲国家杯决赛总表：[`data/normalized/africa-cup-of-nations-finals/index.csv`](data/normalized/africa-cup-of-nations-finals/index.csv)
 - 永贞革新贬谪人物总表：[`data/normalized/yongzhen-reform-exiles/index.csv`](data/normalized/yongzhen-reform-exiles/index.csv)
+- 中国足协杯历届冠军总表：[`data/normalized/cfa-cup-champions/index.csv`](data/normalized/cfa-cup-champions/index.csv)
 - Schema 目录：[`data/schemas/`](data/schemas/)
 
 **参与方式 / Get involved**
@@ -158,11 +160,11 @@
 
 ## 08 &nbsp; ⚖️ 许可与引用 / License & Citation
 
-**按数据集分别授权。** 其余 12 个数据集默认 [CC BY 4.0（署名 4.0 国际）](LICENSE)；`unesco-creative-cities` 采用 [CC0 1.0（公共领域奉献）](https://creativecommons.org/publicdomain/zero/1.0/)。逐集许可见第 04 节清单，并与 [`data/registry.json`](data/registry.json) 的 `license` 字段一致。
+**按数据集分别授权。** 其余 13 个数据集默认 [CC BY 4.0（署名 4.0 国际）](LICENSE)；`unesco-creative-cities` 采用 [CC0 1.0（公共领域奉献）](https://creativecommons.org/publicdomain/zero/1.0/)。逐集许可见第 04 节清单，并与 [`data/registry.json`](data/registry.json) 的 `license` 字段一致。
 
 | 范围 / Scope | 许可 / License | 复用要求 / Requirements |
 | --- | --- | --- |
-| 体育、文化与社会主题其余 12 个数据集 | CC BY 4.0 | 注明来源 `peterggmu/sports-data-hub`、附许可证链接、说明是否修改 |
+| 体育、文化与社会主题其余 13 个数据集 | CC BY 4.0 | 注明来源 `peterggmu/sports-data-hub`、附许可证链接、说明是否修改 |
 | `unesco-creative-cities` | CC0 1.0 | 无需署名，可自由复制、改编、再发布，无需说明修改 |
 
 **逐集来源 / Per-dataset provenance**
@@ -184,6 +186,7 @@
 | fifa-club-world-cup-finals | FIFA 公开赛果整理 | 仅决赛事实字段（球队、比分、主办地）；2001–2004、2024 未举办不入表，2025 起为 32 队新赛制 |
 | africa-cup-of-nations-finals | CAF 公开赛果整理 | 仅决赛事实字段（球队、比分、主办国）；官方届年与因疫情顺延的实际举办年份有别（2021→2022 初、2023→2024 初），已在备注标注 |
 | yongzhen-reform-exiles | 两《唐书》本传及志整理 | 二王八司马贬地/官职据《旧唐书》《新唐书》核对；崖州今地有海口琼山（谭其骧、李勃）与三亚崖城（郭沫若）两说，本表采琼山说并标注 |
+| cfa-cup-champions | 中国足协官网及赛报整理 | 仅冠军、比分、场地等事实字段；专业队时代（1956–1992，8 届）与俱乐部时代（1995–2026，28 届）分开统计，2026 决赛据新华社/光明网核对 |
 
 完整来源与风险标注写在 [`data/registry.json`](data/registry.json) 每个数据集的 `source` 字段。
 

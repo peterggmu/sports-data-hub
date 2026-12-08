@@ -4,8 +4,8 @@
   "description": "中央注册表：normalized 目录保持物理平铺，不设领域子目录；在此登记每个数据集的逻辑领域、记录数与各类路径，实现物理扁平、逻辑可分类。",
   "default_branch": "main",
   "source_type": "self-collected",
-  "updated_at": "2026-12-05",
-  "dataset_count": 13,
+  "updated_at": "2026-12-08",
+  "dataset_count": 14,
   "domains": {
     "sports": "体育",
     "culture": "文化",
@@ -282,6 +282,27 @@
         "type": "public-facts",
         "origin": "唐永贞元年（805）永贞革新失败后「二王八司马」贬谪公开史实，贬地、官职据《旧唐书》《新唐书》本传及志核对，今地对应为通行沿革考证",
         "note": "仅人物、贬地、今地、官职、结局等事实字段 + 本仓库整理；崖州今地有海口琼山（谭其骧、李勃）与三亚崖城（郭沫若）两说，本表采主流琼山说并在 notes_zh 标注争议。非商业参考。",
+        "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "cfa-cup-champions",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "中国足协杯历届冠军",
+      "status": "active",
+      "record_count": 36,
+      "normalized_dir": "data/normalized/cfa-cup-champions",
+      "index_path": "data/normalized/cfa-cup-champions/index.csv",
+      "schema_path": "data/schemas/cfa-cup-champion.schema.json",
+      "raw_dir": "data/raw/self-collected/cfa-cup-champions",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-08",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "中国足协杯（含前身全国足球锦标赛、全国足球优胜者杯）历届冠军公开事实（1956–2026 共 36 届），赛果据中国足协官网及公开赛报核对；2026 决赛上海海港 5–1 云南玉昆据新华社、光明网 2026-12-07 报道确认",
+        "note": "仅球队、比分、场地、年代等事实字段 + 本仓库中文整理；专业队时代与俱乐部时代分开统计不重复计（合计 8+28=36）。非商业参考，不暗示 CFA 背书。",
         "risk": "事实 + 自有整理"
       }
     }

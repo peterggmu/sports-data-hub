@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/cfa-cup-champion.schema.json",
+  "title": "CfaCupChampion",
+  "description": "一条记录代表中国足协杯（含前身全国足球锦标赛/优胜者杯）一届冠军。",
+  "type": "object",
+  "required": [
+    "id",
+    "edition",
+    "year",
+    "tournament_name_zh",
+    "era_zh",
+    "champion_at_time_zh",
+    "runner_up_zh",
+    "score",
+    "decided_by",
+    "venue_zh",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^cfa-cup-[0-9]{4}$"
+    },
+    "edition": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 36
+    },
+    "year": {
+      "type": "integer"
+    },
+    "tournament_name_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "era_zh": {
+      "type": "string",
+      "enum": [
+        "专业队时代",
+        "俱乐部时代"
+      ]
+    },
+    "champion_at_time_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "夺冠当年队名"
+    },
+    "champion_board_name_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "总榜归并队名"
+    },
+    "runner_up_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "score": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decided_by": {
+      "type": "string",
+      "enum": [
+        "single",
+        "extra_time",
+        "penalties",
+        "away_goals",
+        "group"
+      ]
+    },
+    "two_legged": {
+      "type": "boolean",
+      "description": "决赛是否主客场两回合"
+    },
+    "venue_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "决赛场地；两回合为两地"
+    },
+    "notes_zh": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}
