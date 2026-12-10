@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/peterggmu/sports-data-hub/blob/main/data/schemas/element-named-after-place.schema.json",
+  "title": "ElementNamedAfterPlace",
+  "description": "一条记录代表一个以地名（含历史地名/地区/大洲/河流）命名的化学元素。",
+  "type": "object",
+  "required": [
+    "id",
+    "no",
+    "name_zh",
+    "symbol",
+    "atomic_number",
+    "place_origin_zh",
+    "discovery_year_zh",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^element-[a-z]{1,2}$"
+    },
+    "no": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 29
+    },
+    "name_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "symbol": {
+      "type": "string",
+      "pattern": "^[A-Z][a-z]?$"
+    },
+    "atomic_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 118
+    },
+    "place_origin_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "place_name_original": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country_region_zh": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "discovery_year_zh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "公元年份或 '史前'；区间用全角破折号"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

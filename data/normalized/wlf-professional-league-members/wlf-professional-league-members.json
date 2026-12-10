@@ -1,0 +1,452 @@
+[
+  {
+    "id": "wlf-01",
+    "no": 1,
+    "country_zh": "阿尔及利亚",
+    "org_name_en": "Ligue de Football Professionnel",
+    "org_name_zh": "阿尔及利亚职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-02",
+    "no": 2,
+    "country_zh": "安哥拉",
+    "org_name_en": "ANCAF",
+    "org_name_zh": "安哥拉全国足球俱乐部协会",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-03",
+    "no": 3,
+    "country_zh": "澳大利亚",
+    "org_name_en": "Australian Professional Leagues",
+    "org_name_zh": "澳大利亚职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-04",
+    "no": 4,
+    "country_zh": "阿塞拜疆",
+    "org_name_en": "PFL",
+    "org_name_zh": "阿塞拜疆职业足球联盟",
+    "note_zh": "全称 Professional Football League",
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-05",
+    "no": 5,
+    "country_zh": "比利时",
+    "org_name_en": "Pro League",
+    "org_name_zh": "比利时职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-06",
+    "no": 6,
+    "country_zh": "加拿大",
+    "org_name_en": "Canadian Premier League",
+    "org_name_zh": "加拿大超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-07",
+    "no": 7,
+    "country_zh": "哥斯达黎加",
+    "org_name_en": "UNAFUT",
+    "org_name_zh": "哥斯达黎加甲级联赛俱乐部联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-08",
+    "no": 8,
+    "country_zh": "捷克",
+    "org_name_en": "Ligová fotbalová asociace",
+    "org_name_zh": "捷克职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-09",
+    "no": 9,
+    "country_zh": "丹麦",
+    "org_name_en": "Divisionsforeningen",
+    "org_name_zh": "丹麦职业联赛协会",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-10",
+    "no": 10,
+    "country_zh": "多米尼加",
+    "org_name_en": "Liga Dominicana de Fútbol",
+    "org_name_zh": "多米尼加足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-11",
+    "no": 11,
+    "country_zh": "厄瓜多尔",
+    "org_name_en": "Liga Pro",
+    "org_name_zh": "厄瓜多尔职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-12",
+    "no": 12,
+    "country_zh": "埃及",
+    "org_name_en": "Egyptian Professional League",
+    "org_name_zh": "埃及职业足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-13",
+    "no": 13,
+    "country_zh": "英格兰",
+    "org_name_en": "Premier League",
+    "org_name_zh": "英格兰超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-14",
+    "no": 14,
+    "country_zh": "芬兰",
+    "org_name_en": "Veikkausliiga",
+    "org_name_zh": "芬兰超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-15",
+    "no": 15,
+    "country_zh": "法国",
+    "org_name_en": "Ligue de Football Professionnel",
+    "org_name_zh": "法国职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-16",
+    "no": 16,
+    "country_zh": "德国",
+    "org_name_en": "Bundesliga",
+    "org_name_zh": "德国职业足球联盟",
+    "note_zh": "WLF 官方名单作 DFL Deutsche Fußball Liga",
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-17",
+    "no": 17,
+    "country_zh": "希腊",
+    "org_name_en": "Super League Greece",
+    "org_name_zh": "希腊超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-18",
+    "no": 18,
+    "country_zh": "洪都拉斯",
+    "org_name_en": "Liga Nacional de Fútbol Profesional Honduras",
+    "org_name_zh": "洪都拉斯全国职业足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-19",
+    "no": 19,
+    "country_zh": "冰岛",
+    "org_name_en": "Icelandic Topfootball",
+    "org_name_zh": "冰岛顶级足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-20",
+    "no": 20,
+    "country_zh": "以色列",
+    "org_name_en": "Israeli Professional Football Leagues",
+    "org_name_zh": "以色列职业足球联赛组织",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-21",
+    "no": 21,
+    "country_zh": "意大利",
+    "org_name_en": "Serie A",
+    "org_name_zh": "意大利足球甲级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-22",
+    "no": 22,
+    "country_zh": "日本",
+    "org_name_en": "J.League",
+    "org_name_zh": "日本职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-23",
+    "no": 23,
+    "country_zh": "拉脱维亚",
+    "org_name_en": "Futbola Virslīga",
+    "org_name_zh": "拉脱维亚足球超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-24",
+    "no": 24,
+    "country_zh": "马达加斯加",
+    "org_name_en": "Pro League",
+    "org_name_zh": "马达加斯加职业足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-25",
+    "no": 25,
+    "country_zh": "马来西亚",
+    "org_name_en": "Malaysian Football League",
+    "org_name_zh": "马来西亚足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-26",
+    "no": 26,
+    "country_zh": "墨西哥",
+    "org_name_en": "Liga MX",
+    "org_name_zh": "墨西哥足球甲级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-27",
+    "no": 27,
+    "country_zh": "荷兰",
+    "org_name_en": "Eredivisie",
+    "org_name_zh": "荷兰足球甲级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-28",
+    "no": 28,
+    "country_zh": "尼加拉瓜",
+    "org_name_en": "Liga Primera",
+    "org_name_zh": "尼加拉瓜甲级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-29",
+    "no": 29,
+    "country_zh": "尼日利亚",
+    "org_name_en": "Nigeria Premier Football League",
+    "org_name_zh": "尼日利亚足球超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-30",
+    "no": 30,
+    "country_zh": "北爱尔兰",
+    "org_name_en": "NIFL",
+    "org_name_zh": "北爱尔兰足球联赛",
+    "note_zh": "全称 Northern Ireland Football League",
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-31",
+    "no": 31,
+    "country_zh": "巴拿马",
+    "org_name_en": "Liga Panameña de Fútbol",
+    "org_name_zh": "巴拿马足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-32",
+    "no": 32,
+    "country_zh": "波兰",
+    "org_name_en": "Ekstraklasa",
+    "org_name_zh": "波兰足球超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-33",
+    "no": 33,
+    "country_zh": "葡萄牙",
+    "org_name_en": "Liga Portugal",
+    "org_name_zh": "葡萄牙职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-34",
+    "no": 34,
+    "country_zh": "卡塔尔",
+    "org_name_en": "Qatar Stars League",
+    "org_name_zh": "卡塔尔星级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-35",
+    "no": 35,
+    "country_zh": "罗马尼亚",
+    "org_name_en": "Liga Profesionista de Fotbal",
+    "org_name_zh": "罗马尼亚职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-36",
+    "no": 36,
+    "country_zh": "沙特阿拉伯",
+    "org_name_en": "Saudi Professional League",
+    "org_name_zh": "沙特职业足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-37",
+    "no": 37,
+    "country_zh": "苏格兰",
+    "org_name_en": "Scottish Professional Football League",
+    "org_name_zh": "苏格兰职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-38",
+    "no": 38,
+    "country_zh": "塞尔维亚",
+    "org_name_en": "Super Liga Srbije",
+    "org_name_zh": "塞尔维亚超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-39",
+    "no": 39,
+    "country_zh": "斯洛伐克",
+    "org_name_en": "Únia ligových klubov",
+    "org_name_zh": "斯洛伐克联赛俱乐部联盟",
+    "note_zh": "原文 Unia Ligovych Klubov 补正变音符",
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-40",
+    "no": 40,
+    "country_zh": "南非",
+    "org_name_en": "Premier Soccer League",
+    "org_name_zh": "南非超级足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-41",
+    "no": 41,
+    "country_zh": "西班牙",
+    "org_name_en": "LaLiga",
+    "org_name_zh": "西班牙职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-42",
+    "no": 42,
+    "country_zh": "瑞典",
+    "org_name_en": "Föreningen Svensk Elitfotboll",
+    "org_name_zh": "瑞典精英足球协会",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-43",
+    "no": 43,
+    "country_zh": "苏里南",
+    "org_name_en": "Suriname Major League",
+    "org_name_zh": "苏里南超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-44",
+    "no": 44,
+    "country_zh": "瑞士",
+    "org_name_en": "Swiss Football League",
+    "org_name_zh": "瑞士足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-45",
+    "no": 45,
+    "country_zh": "土耳其",
+    "org_name_en": "Turkish Clubs Union",
+    "org_name_zh": "土耳其俱乐部联盟",
+    "note_zh": "原文 Union of Clubs，即 Kulüpler Birliği",
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-46",
+    "no": 46,
+    "country_zh": "乌克兰",
+    "org_name_en": "Ukrainian Premier League",
+    "org_name_zh": "乌克兰超级联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-47",
+    "no": 47,
+    "country_zh": "阿联酋",
+    "org_name_en": "UAE Pro League",
+    "org_name_zh": "阿联酋职业足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-48",
+    "no": 48,
+    "country_zh": "美国",
+    "org_name_en": "Major League Soccer",
+    "org_name_zh": "美国职业足球大联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-49",
+    "no": 49,
+    "country_zh": "乌兹别克斯坦",
+    "org_name_en": "Uzbekistan Professional Football League",
+    "org_name_zh": "乌兹别克斯坦职业足球联盟",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "wlf-50",
+    "no": 50,
+    "country_zh": "津巴布韦",
+    "org_name_en": "Premier Soccer League",
+    "org_name_zh": "津巴布韦超级足球联赛",
+    "note_zh": null,
+    "updated_at": "2026-12-10"
+  }
+]

@@ -4,12 +4,13 @@
   "description": "中央注册表：normalized 目录保持物理平铺，不设领域子目录；在此登记每个数据集的逻辑领域、记录数与各类路径，实现物理扁平、逻辑可分类。",
   "default_branch": "main",
   "source_type": "self-collected",
-  "updated_at": "2026-12-08",
-  "dataset_count": 14,
+  "updated_at": "2026-12-10",
+  "dataset_count": 16,
   "domains": {
     "sports": "体育",
     "culture": "文化",
-    "society": "社会"
+    "society": "社会",
+    "science": "科学"
   },
   "datasets": [
     {
@@ -303,6 +304,48 @@
         "type": "public-facts",
         "origin": "中国足协杯（含前身全国足球锦标赛、全国足球优胜者杯）历届冠军公开事实（1956–2026 共 36 届），赛果据中国足协官网及公开赛报核对；2026 决赛上海海港 5–1 云南玉昆据新华社、光明网 2026-12-07 报道确认",
         "note": "仅球队、比分、场地、年代等事实字段 + 本仓库中文整理；专业队时代与俱乐部时代分开统计不重复计（合计 8+28=36）。非商业参考，不暗示 CFA 背书。",
+        "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "elements-named-after-places",
+      "domain": "science",
+      "domain_zh": "科学",
+      "name_zh": "以地名命名的化学元素",
+      "status": "active",
+      "record_count": 29,
+      "normalized_dir": "data/normalized/elements-named-after-places",
+      "index_path": "data/normalized/elements-named-after-places/index.csv",
+      "schema_path": "data/schemas/element-named-after-place.schema.json",
+      "raw_dir": "data/raw/self-collected/elements-named-after-places",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "元素周期表中以地名（含历史地名、地区、大洲、河流）命名的 29 个化学元素公开事实，元素名源与发现年份据 IUPAC 元素表及科普中国《化学元素中的地理冷知识》等公开资料核对",
+        "note": "仅元素符号、原子序数、地名来源、发现年份等事实字段 + 本仓库中文整理。发现年份口径：1755 为约瑟夫·布莱克区分苦土（镁土），金属镁 1808 年由戴维制得；钬取索雷光谱法 1878（克莱夫 1879 分离并命名）。非商业参考。",
+        "risk": "事实 + 自有整理"
+      }
+    },
+    {
+      "id": "wlf-professional-league-members",
+      "domain": "sports",
+      "domain_zh": "体育",
+      "name_zh": "世界足球联赛论坛成员职业联赛组织",
+      "status": "active",
+      "record_count": 50,
+      "normalized_dir": "data/normalized/wlf-professional-league-members",
+      "index_path": "data/normalized/wlf-professional-league-members/index.csv",
+      "schema_path": "data/schemas/wlf-professional-league-member.schema.json",
+      "raw_dir": "data/raw/self-collected/wlf-professional-league-members",
+      "source_type": "self-collected",
+      "updated_at": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "source": {
+        "type": "public-facts",
+        "origin": "世界足球联赛论坛（World Leagues Forum，2017 年成立于苏黎世，现名 World Leagues Association）成员职业联赛组织公开名单，据 WLF 官网媒体资料核对",
+        "note": "仅国家、组织英文名、中文译名等事实字段 + 本仓库整理；成员随时间增减，本表为快照。订正：斯洛伐克 Únia ligových klubov（补变音符）、土耳其 Turkish Clubs Union（Kulüpler Birliği）；德国 WLF 官方作 DFL Deutsche Fußball Liga。非商业参考，不暗示 WLF 背书。",
         "risk": "事实 + 自有整理"
       }
     }

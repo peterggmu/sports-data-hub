@@ -52,6 +52,8 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - 非洲国家杯决赛 `id` 格式：`afcon-官方届年`，例如 `afcon-1957`、`afcon-2025`；因疫情顺延的实际举办年份在 `notes_zh` 标注（如 2021 届于 2022 年初举行）。
 - 永贞革新贬谪人物 `id` 格式：`yongzhen-姓名拼音slug`（小写、非字母数字转连字符），例如 `yongzhen-liu-zongyuan`、`yongzhen-wei-zheyi`。
 - 中国足协杯历届冠军 `id` 格式：`cfa-cup-年份`，例如 `cfa-cup-1956`、`cfa-cup-2026`。
+- 以地名命名的化学元素 `id` 格式：`element-符号小写`，例如 `element-mg`、`element-ts`。
+- 世界足球联赛论坛成员 `id` 格式：`wlf-序号两位数字`，例如 `wlf-01`、`wlf-50`（序号随名单快照固定）。
 - 日期字段使用 `YYYY-MM-DD`；日期时间使用 ISO 8601 并带时区偏移，例如 `2026-11-25T19:30:00+08:00`。
 - 暂缺的字段统一填 `null`，不要留空字符串或自行编造。
 
@@ -515,3 +517,47 @@ raw 层对应约定：每个数据集在 `data/raw/self-collected/<数据集 slu
 - **赛制**：1998–2002、2012–2019 部分年份决赛为主客场两回合（`two_legged=true`）；客场进球制取胜记 `decided_by=away_goals`（如 2002 青岛海牛、2016/2017/2018）。1956 为首届循环赛制无决赛（`decided_by=group`），1990–1992 仅记决赛城市与队名。
 - **停办时段**：1957–1959、1961–1983、1987–1989、1993–1994、2007–2010 赛事停办，届次在这些年份不出现（见 `cfa-cup-standings.json` 同级目录口径）。
 - **冠军统计（俱乐部时代）**：山东泰山 8 次居首，北京国安 5 次，上海申花 4 次，大连实德、广州恒大、上海海港各 2 次；专业队时代上海、辽宁各 2 次。
+
+## 十七、element-named-after-place（以地名命名的化学元素）
+
+收录元素周期表中以地名（含历史地名、地区、大洲、河流）命名的化学元素，共 29 个，按原子序数升序。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `element-符号小写`，全局唯一 |
+| no | integer | 是 | 表内序号，1–29 |
+| name_zh | string | 是 | 元素中文名 |
+| symbol | string | 是 | 元素符号（IUPAC） |
+| atomic_number | integer | 是 | 原子序数 |
+| place_origin_zh | string | 是 | 地名来源（中文说明） |
+| place_name_original | string | 是 | 来源地名原文/词源 |
+| country_region_zh | string \| null | 否 | 对应国家或地区 |
+| discovery_year_zh | string | 是 | 发现年份；公元年份或「史前」，区间用全角破折号 |
+| updated_at | string | 是 | 最后核对日期 |
+
+存储与口径约定：
+
+- **收录范围**：以地名命名且名称可追溯到具体地点/地区的 29 个元素；以人名（居里、锿等）或天体（铀、镎、钚）命名的不在范围内。
+- **发现年份口径**：记「首次识别/发现」年份而非金属单质制得年份——如镁 1755 为约瑟夫·布莱克区分苦土（1808 戴维制得金属）、锶 1790 为斯特朗蒂安铅矿确认（1808 制得金属）；钬取索雷光谱法 1878（1879 克莱夫分离并命名）；铜为「史前」；𬭊 1968—1970 对应杜布纳与伯克利的优先权争议期。
+- **伊特比（Ytterby）**：钇、铽、铒、镱 4 种元素直接以该村命名；钪、钬、铥也从该村矿石发现但以其他地名命名。
+- **新元素**：𬭊(Db)、𬭶(Hs)、𫟼(Ds)、鿭(Nh)、镆(Mc)、𫟷(Lv)、鿬(Ts) 为 IUPAC 已正式命名元素，中文用字以全国科学技术名词审定委员会公布为准。
+
+## 十八、wlf-professional-league-member（世界足球联赛论坛成员职业联赛组织）
+
+收录世界足球联赛论坛（World Leagues Forum，2017 年成立于苏黎世，现名 World Leagues Association）成员职业联赛组织名单，共 50 个，为名单快照。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | string | 是 | `wlf-序号两位数字`，全局唯一 |
+| no | integer | 是 | 表内序号 |
+| country_zh | string | 是 | 国家/地区（中文） |
+| org_name_en | string | 是 | 组织英文/当地语原名 |
+| org_name_zh | string | 是 | 中文译名 |
+| note_zh | string \| null | 否 | 名称口径说明 |
+| updated_at | string | 是 | 最后核对日期 |
+
+存储与口径约定：
+
+- **成员快照**：WLF 成员随时间增减，本表记录整理时点的成员名单快照；使用时注意时效。
+- **名称订正**：斯洛伐克原文「Unia Ligovych Klubov」补正变音符为 **Únia ligových klubov**；土耳其原文「Union of Clubs」按 WLF 官方名单订正为 **Turkish Clubs Union**（Kulüpler Birliği）；德国 WLF 官方作 **DFL Deutsche Fußball Liga**，本表沿用源表「Bundesliga」并在备注注明。
+- **同一组织多国同名**（如 Pro League、Premier Soccer League）依国家字段区分，不合并。
